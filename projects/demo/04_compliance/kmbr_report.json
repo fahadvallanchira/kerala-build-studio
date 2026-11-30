@@ -1,0 +1,493 @@
+{
+ "ruleset": {
+  "ruleset": "KMBR-2019",
+  "as_amended_to": "2025-10-29",
+  "extracted_on": "2026-11-18",
+  "applies_to": [
+   "municipality",
+   "corporation"
+  ]
+ },
+ "areas": {
+  "plot_area": 223.26,
+  "plot_cents": 5.52,
+  "levels": {
+   "GF": {
+    "built_up": 129.36,
+    "floor_area": 112.0,
+    "open_terrace": 0.0
+   },
+   "FF": {
+    "built_up": 87.92,
+    "floor_area": 87.92,
+    "open_terrace": 41.44
+   }
+  },
+  "built_up": 217.28,
+  "built_up_sqft": 2339,
+  "floor_area": 199.92,
+  "coverage_area": 129.36,
+  "coverage_pct": 57.9,
+  "fsi": 0.895,
+  "height": 6.75,
+  "storeys": 2
+ },
+ "small_plot": false,
+ "results": [
+  {
+   "id": "JUR",
+   "rule": "R.1(2)",
+   "item": "Applicable rule set",
+   "required": "KMBR 2019 for Municipality / Corporation; KPBR 2019 for Grama Panchayat",
+   "provided": "municipality",
+   "status": "INFO",
+   "note": "",
+   "conf": "high"
+  },
+  {
+   "id": "COV",
+   "rule": "R.27 T.6",
+   "item": "Coverage",
+   "required": "<= 65 %",
+   "provided": "57.9 %",
+   "status": "PASS",
+   "note": "129.36 of 223.26 sq m",
+   "conf": "medium"
+  },
+  {
+   "id": "FSI",
+   "rule": "R.27 T.6",
+   "item": "Floor space index",
+   "required": "<= 3.0 (up to 4.0 with fee)",
+   "provided": 0.895,
+   "status": "PASS",
+   "note": "Floor area 199.92 sq m (parking excluded, verandah/sit-out at 50 %)",
+   "conf": "medium"
+  },
+  {
+   "id": "YARD0-MIN",
+   "rule": "R.26 T.4",
+   "item": "Rear yard (edge 0) - minimum",
+   "required": ">= 1.00 m",
+   "provided": "1.80 m",
+   "status": "PASS",
+   "note": "Table row A1_A2_any__F_upto_200",
+   "conf": "medium"
+  },
+  {
+   "id": "YARD0-AVG",
+   "rule": "R.26 T.4",
+   "item": "Rear yard (edge 0) - average",
+   "required": ">= 1.50 m",
+   "provided": "1.80 m",
+   "status": "PASS",
+   "note": "Average = mean depth over the building frontage on this side",
+   "conf": "medium"
+  },
+  {
+   "id": "YARD1-MIN",
+   "rule": "R.26 T.4",
+   "item": "Side yard (edge 1) - minimum",
+   "required": ">= 1.00 m",
+   "provided": "1.20 m",
+   "status": "PASS",
+   "note": "Table row A1_A2_any__F_upto_200",
+   "conf": "medium"
+  },
+  {
+   "id": "YARD1-AVG",
+   "rule": "R.26 T.4",
+   "item": "Side yard (edge 1) - average",
+   "required": ">= 1.00 m",
+   "provided": "1.20 m",
+   "status": "PASS",
+   "note": "Average = mean depth over the building frontage on this side",
+   "conf": "medium"
+  },
+  {
+   "id": "YARD2-MIN",
+   "rule": "R.26 T.4 / R.23 T.3",
+   "item": "Front yard (edge 2) - minimum",
+   "required": ">= 3.00 m",
+   "provided": "3.30 m",
+   "status": "PASS",
+   "note": "Table row A1_A2_any__F_upto_200",
+   "conf": "medium"
+  },
+  {
+   "id": "YARD2-AVG",
+   "rule": "R.26 T.4",
+   "item": "Front yard (edge 2) - average",
+   "required": ">= 3.00 m",
+   "provided": "3.30 m",
+   "status": "PASS",
+   "note": "Average = mean depth over the building frontage on this side",
+   "conf": "medium"
+  },
+  {
+   "id": "YARD3-MIN",
+   "rule": "R.26 T.4",
+   "item": "Side yard (edge 3) - minimum",
+   "required": ">= 1.00 m",
+   "provided": "1.20 m",
+   "status": "PASS",
+   "note": "Table row A1_A2_any__F_upto_200",
+   "conf": "medium"
+  },
+  {
+   "id": "YARD3-AVG",
+   "rule": "R.26 T.4",
+   "item": "Side yard (edge 3) - average",
+   "required": ">= 1.00 m",
+   "provided": "1.20 m",
+   "status": "PASS",
+   "note": "Average = mean depth over the building frontage on this side",
+   "conf": "medium"
+  },
+  {
+   "id": "HGT",
+   "rule": "R.24",
+   "item": "Building height vs street",
+   "required": "<= 18.60 m = 2 x (street 6.0 + yard 3.30)",
+   "provided": "6.75 m",
+   "status": "PASS",
+   "note": "Single/dual residential up to 8 m read as exempt",
+   "conf": "medium"
+  },
+  {
+   "id": "ACC",
+   "rule": "R.28 T.7/8",
+   "item": "Access width",
+   "required": "No minimum (single unit <= 300 sq m)",
+   "provided": "6.0 m",
+   "status": "PASS",
+   "note": "Motorable access >= 3.0 m (2.4 m for A1 <= 8 units) wherever car parking is required",
+   "conf": "medium"
+  },
+  {
+   "id": "PRK",
+   "rule": "R.29 T.9",
+   "item": "Off-street car parking",
+   "required": "No numeric minimum read for single/dual unit houses",
+   "provided": "1 car(s)",
+   "status": "INFO",
+   "note": "Table 9 addresses apartments/flats; no numeric minimum read for single/dual houses.",
+   "conf": "medium"
+  },
+  {
+   "id": "SAN-GF-T3",
+   "rule": "R.34",
+   "item": "Bed 3 Bath - combined bath/WC size",
+   "required": ">= 2.2 sq m, side >= 1.1 m",
+   "provided": "3.20 sq m, side 1.60 m",
+   "status": "PASS",
+   "note": "Centreline size; clear size is about 0.15-0.2 m less each way",
+   "conf": "medium"
+  },
+  {
+   "id": "SAN-GF-T1",
+   "rule": "R.34",
+   "item": "Common Bath - combined bath/WC size",
+   "required": ">= 2.2 sq m, side >= 1.1 m",
+   "provided": "4.80 sq m, side 2.00 m",
+   "status": "PASS",
+   "note": "Centreline size; clear size is about 0.15-0.2 m less each way",
+   "conf": "medium"
+  },
+  {
+   "id": "SAN-FF-MT",
+   "rule": "R.34",
+   "item": "Master Bath - combined bath/WC size",
+   "required": ">= 2.2 sq m, side >= 1.1 m",
+   "provided": "5.28 sq m, side 2.20 m",
+   "status": "PASS",
+   "note": "Centreline size; clear size is about 0.15-0.2 m less each way",
+   "conf": "medium"
+  },
+  {
+   "id": "SAN-FF-T2",
+   "rule": "R.34",
+   "item": "Common Bath - combined bath/WC size",
+   "required": ">= 2.2 sq m, side >= 1.1 m",
+   "provided": "3.20 sq m, side 1.60 m",
+   "status": "PASS",
+   "note": "Centreline size; clear size is about 0.15-0.2 m less each way",
+   "conf": "medium"
+  },
+  {
+   "id": "STR",
+   "rule": "R.35",
+   "item": "Staircases",
+   "required": "2 if more than three floors incl. basement; else 1",
+   "provided": "2 floors, stair on 1 level(s)",
+   "status": "PASS",
+   "note": "",
+   "conf": "medium"
+  },
+  {
+   "id": "PAR",
+   "rule": "R.39A",
+   "item": "Parapet / guard rail height",
+   "required": ">= 1.2 m, gaps < 0.10 m",
+   "provided": "1.2 m",
+   "status": "PASS",
+   "note": "",
+   "conf": "medium"
+  },
+  {
+   "id": "OCC",
+   "rule": "R.37 T.17",
+   "item": "Occupant load (for exits)",
+   "required": "12.5 sq m / person",
+   "provided": "16 persons",
+   "status": "INFO",
+   "note": "",
+   "conf": "medium"
+  },
+  {
+   "id": "RWH",
+   "rule": "R.76",
+   "item": "Rainwater storage",
+   "required": "Mandatory above 300 sq m built-up",
+   "provided": "217.28 sq m",
+   "status": "INFO",
+   "note": "Not mandatory at this size; recharge pit still recommended for Kerala rainfall",
+   "conf": "medium"
+  },
+  {
+   "id": "SOL",
+   "rule": "R.77",
+   "item": "Solar installation",
+   "required": "Mandatory above 500 sq m (A1, A2, C, D)",
+   "provided": "217.28 sq m",
+   "status": "INFO",
+   "note": "",
+   "conf": "medium"
+  },
+  {
+   "id": "WELL-septic_tank",
+   "rule": "R.75/79",
+   "item": "Well to septic tank",
+   "required": ">= 7.5 m",
+   "provided": "7.70 m",
+   "status": "PASS",
+   "note": "Centre-to-centre; measure edge-to-edge on the final drawing",
+   "conf": "low"
+  },
+  {
+   "id": "WELL-soak_pit",
+   "rule": "R.75/79",
+   "item": "Well to soak pit",
+   "required": ">= 7.5 m",
+   "provided": "9.50 m",
+   "status": "PASS",
+   "note": "Centre-to-centre; measure edge-to-edge on the final drawing",
+   "conf": "low"
+  },
+  {
+   "id": "BND-septic_tank",
+   "rule": "R.75/79",
+   "item": "Septic Tank to plot boundary",
+   "required": ">= 1.2 m",
+   "provided": "1.50 m",
+   "status": "PASS",
+   "note": "",
+   "conf": "low"
+  },
+  {
+   "id": "BND-soak_pit",
+   "rule": "R.75/79",
+   "item": "Soak Pit to plot boundary",
+   "required": ">= 1.2 m",
+   "provided": "1.40 m",
+   "status": "PASS",
+   "note": "",
+   "conf": "low"
+  },
+  {
+   "id": "BND-well",
+   "rule": "R.75/79",
+   "item": "Well to plot boundary",
+   "required": ">= 1.2 m",
+   "provided": "1.30 m",
+   "status": "PASS",
+   "note": "",
+   "conf": "low"
+  },
+  {
+   "id": "PERM",
+   "rule": "R.26",
+   "item": "Permeable open space",
+   "required": ">= 50 % of 93.9 sq m open space",
+   "provided": "63 %",
+   "status": "PASS",
+   "note": "From the landscape layout: driveway in permeable pavers; 51.8 % if the driveway is concreted",
+   "conf": "medium"
+  },
+  {
+   "id": "NOC-FIRE",
+   "rule": "R.5 T.A",
+   "item": "Fire & Rescue Services",
+   "required": "NOC > 1000 sq m or > 15 m; self-declaration 300-1000 sq m",
+   "provided": "217.28 sq m, 6.75 m",
+   "status": "INFO",
+   "note": "Not triggered",
+   "conf": "medium"
+  },
+  {
+   "id": "NOC-AIR",
+   "rule": "R.5 T.A / R.22",
+   "item": "Airport (AAI) height clearance",
+   "required": "Needed if within 20 km of aerodrome reference point",
+   "provided": 26,
+   "status": "INFO",
+   "note": "Not triggered",
+   "conf": "medium"
+  },
+  {
+   "id": "NOC-RLY",
+   "rule": "R.5 T.A / R.22",
+   "item": "Railway",
+   "required": "Needed if within 30 m of railway boundary",
+   "provided": 900,
+   "status": "INFO",
+   "note": "Not triggered",
+   "conf": "medium"
+  },
+  {
+   "id": "NOC-ASI",
+   "rule": "R.5 T.A / R.22",
+   "item": "Protected monument (ASI / State Archaeology)",
+   "required": "Needed if within 300 m",
+   "provided": "not stated",
+   "status": "REVIEW",
+   "note": "Confirm at site analysis",
+   "conf": "medium"
+  },
+  {
+   "id": "NOC-CRZ",
+   "rule": "R.5 T.A / R.22",
+   "item": "Coastal Regulation Zone (KCZMA)",
+   "required": "Needed if site inside CRZ",
+   "provided": false,
+   "status": "INFO",
+   "note": "Not triggered",
+   "conf": "medium"
+  },
+  {
+   "id": "NOC-PADDY",
+   "rule": "R.5 T.A / R.22",
+   "item": "Paddy land / wetland (Act 28 of 2008) - land type in BTR & data bank",
+   "required": "Needed if land recorded as paddy / wetland",
+   "provided": false,
+   "status": "INFO",
+   "note": "Not triggered",
+   "conf": "medium"
+  },
+  {
+   "id": "NOC-HT",
+   "rule": "R.5 T.A / R.22",
+   "item": "Overhead electric line clearance (KSEB / Electrical Inspectorate)",
+   "required": "Needed if line over or beside the plot",
+   "provided": "not stated",
+   "status": "REVIEW",
+   "note": "Confirm at site analysis",
+   "conf": "medium"
+  },
+  {
+   "id": "NOC-ESZ",
+   "rule": "R.5 T.A / R.22",
+   "item": "Forest / eco-sensitive / landslide-prone zone",
+   "required": "Needed if site in notified zone",
+   "provided": false,
+   "status": "INFO",
+   "note": "Not triggered",
+   "conf": "medium"
+  },
+  {
+   "id": "ROUTE",
+   "rule": "R.2(1)(bna), R.4(2)",
+   "item": "Permit route",
+   "required": "Low-risk: < 300 sq m, <= 2 storeys",
+   "provided": "217.28 sq m, 2 storeys",
+   "status": "INFO",
+   "note": "Low-risk: self-certified application -> acknowledgement certificate (deemed permit) on K-SMART",
+   "conf": "medium"
+  }
+ ],
+ "summary": {
+  "PASS": 24,
+  "FAIL": 0,
+  "REVIEW": 2,
+  "INFO": 12,
+  "unverified_rule_values": 24
+ },
+ "yards_measured": [
+  {
+   "i": 0,
+   "kind": "rear",
+   "min": 1.8,
+   "avg": 1.8
+  },
+  {
+   "i": 1,
+   "kind": "side",
+   "min": 1.2,
+   "avg": 1.2
+  },
+  {
+   "i": 2,
+   "kind": "front",
+   "min": 3.3,
+   "avg": 3.3
+  },
+  {
+   "i": 3,
+   "kind": "side",
+   "min": 1.2,
+   "avg": 1.2
+  }
+ ],
+ "yards_required": [
+  {
+   "i": 0,
+   "kind": "rear",
+   "min_req": 1.0,
+   "avg_req": 1.5,
+   "road_setback": null,
+   "road": null,
+   "length": 12.2
+  },
+  {
+   "i": 1,
+   "kind": "side",
+   "min_req": 1.0,
+   "avg_req": 1.0,
+   "road_setback": null,
+   "road": null,
+   "length": 18.3
+  },
+  {
+   "i": 2,
+   "kind": "front",
+   "min_req": 3.0,
+   "avg_req": 3.0,
+   "road_setback": 3.0,
+   "road": {
+    "name": "Municipal road",
+    "width": 6.0,
+    "class": "unnotified"
+   },
+   "length": 12.2
+  },
+  {
+   "i": 3,
+   "kind": "side",
+   "min_req": 1.0,
+   "avg_req": 1.0,
+   "road_setback": null,
+   "road": null,
+   "length": 18.3
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "params": {
+  "sbc_kn_m2": 150,
+  "zone_factor": 0.16,
+  "R": 3.0,
+  "I": 1.0,
+  "grade": "M25",
+  "steel": "Fe 500D",
+  "live_kn_m2": 2.0,
+  "finish_kn_m2": 1.0,
+  "partition_kn_m2": 1.0,
+  "wall_density": 20.0
+ },
+ "slabs": [
+  {
+   "room": "Car Porch",
+   "level": "GF",
+   "lx": 3.2,
+   "ly": 4.6,
+   "type": "two-way",
+   "slab_mm": 110
+  },
+  {
+   "room": "Sit-out",
+   "level": "GF",
+   "lx": 2.2,
+   "ly": 2.4,
+   "type": "two-way",
+   "slab_mm": 100
+  },
+  {
+   "room": "Living",
+   "level": "GF",
+   "lx": 4.2,
+   "ly": 4.6,
+   "type": "two-way",
+   "slab_mm": 130
+  },
+  {
+   "room": "Home Office",
+   "level": "GF",
+   "lx": 2.4,
+   "ly": 2.4,
+   "type": "two-way",
+   "slab_mm": 100
+  },
+  {
+   "room": "Hall",
+   "level": "GF",
+   "lx": 2.4,
+   "ly": 4.8,
+   "type": "one-way",
+   "slab_mm": 120
+  },
+  {
+   "room": "Stair",
+   "level": "GF",
+   "lx": 3.2,
+   "ly": 3.2,
+   "type": "two-way",
+   "slab_mm": 110
+  },
+  {
+   "room": "Dining",
+   "level": "GF",
+   "lx": 3.8,
+   "ly": 4.2,
+   "type": "two-way",
+   "slab_mm": 130
+  },
+  {
+   "room": "Kitchen",
+   "level": "GF",
+   "lx": 3.2,
+   "ly": 4.2,
+   "type": "two-way",
+   "slab_mm": 110
+  },
+  {
+   "room": "Work Area",
+   "level": "GF",
+   "lx": 1.6,
+   "ly": 4.2,
+   "type": "one-way",
+   "slab_mm": 100
+  },
+  {
+   "room": "Bedroom 3",
+   "level": "GF",
+   "lx": 3.2,
+   "ly": 3.8,
+   "type": "two-way",
+   "slab_mm": 110
+  },
+  {
+   "room": "Bed 3 Bath",
+   "level": "GF",
+   "lx": 1.6,
+   "ly": 2.0,
+   "type": "two-way",
+   "slab_mm": 100
+  },
+  {
+   "room": "Pooja",
+   "level": "GF",
+   "lx": 1.2,
+   "ly": 1.6,
+   "type": "two-way",
+   "slab_mm": 100
+  },
+  {
+   "room": "Passage",
+   "level": "GF",
+   "lx": 1.8,
+   "ly": 2.4,
+   "type": "two-way",
+   "slab_mm": 100
+  },
+  {
+   "room": "Common Bath",
+   "level": "GF",
+   "lx": 2.0,
+   "ly": 2.4,
+   "type": "two-way",
+   "slab_mm": 100
+  },
+  {
+   "room": "Master Bedroom",
+   "level": "FF",
+   "lx": 4.2,
+   "ly": 4.6,
+   "type": "two-way",
+   "slab_mm": 130
+  },
+  {
+   "room": "Master Bath",
+   "level": "FF",
+   "lx": 2.2,
+   "ly": 2.4,
+   "type": "two-way",
+   "slab_mm": 100
+  },
+  {
+   "room": "Dressing",
+   "level": "FF",
+   "lx": 1.2,
+   "ly": 2.4,
+   "type": "two-way",
+   "slab_mm": 100
+  },
+  {
+   "room": "Passage",
+   "level": "FF",
+   "lx": 1.2,
+   "ly": 2.4,
+   "type": "one-way",
+   "slab_mm": 100
+  },
+  {
+   "room": "Bedroom 2",
+   "level": "FF",
+   "lx": 3.2,
+   "ly": 4.6,
+   "type": "two-way",
+   "slab_mm": 110
+  },
+  {
+   "room": "Stair",
+   "level": "FF",
+   "lx": 3.2,
+   "ly": 3.2,
+   "type": "two-way",
+   "slab_mm": 110
+  },
+  {
+   "room": "Lobby",
+   "level": "FF",
+   "lx": 2.4,
+   "ly": 4.8,
+   "type": "one-way",
+   "slab_mm": 120
+  },
+  {
+   "room": "Family Lounge",
+   "level": "FF",
+   "lx": 3.8,
+   "ly": 4.2,
+   "type": "two-way",
+   "slab_mm": 130
+  },
+  {
+   "room": "Laundry",
+   "level": "FF",
+   "lx": 1.2,
+   "ly": 1.6,
+   "type": "two-way",
+   "slab_mm": 100
+  },
+  {
+   "room": "Common Bath",
+   "level": "FF",
+   "lx": 1.6,
+   "ly": 2.0,
+   "type": "two-way",
+   "slab_mm": 100
+  }
+ ],
+ "slab_mm": 130,
+ "max_span_m": 4.2,
+ "beam": "230 x 350 mm (span/12)",
+ "columns": {
+  "count_estimate": 11,
+  "tributary_m2": 11.8,
+  "factored_load_kn": 467,
+  "size": "230 x 300 mm"
+ },
+ "footing": {
+  "service_load_kn": 343,
+  "area_m2": 2.29,
+  "size": "1.6 m square isolated footing"
+ },
+ "seismic": {
+  "weight_kn": 3136,
+  "period_s": 0.19,
+  "Ah": 0.0667,
+  "base_shear_kn": 209
+ },
+ "notes": [
+  "Soil investigation is mandatory before foundation design; SBC here is an assumed placeholder. Laterite, filled paddy land and coastal sand behave very differently.",
+  "Seismic: Kerala is Zone III (Z = 0.16) under IS 1893 (Part 1):2016. A 2025 revision was published and then withdrawn - the engineer must confirm the edition in force on the design date.",
+  "Wind: basic wind speed about 39 m/s for most of Kerala (IS 875 Part 3) - confirm for the site; sloped/truss roofs need uplift checks.",
+  "Durability: coastal and high-rainfall exposure - 'severe' exposure cover and M30 may govern within the coastal belt (IS 456 Table 3/5).",
+  "Framed RCC with block infill assumed. Load-bearing laterite/block masonry is viable for G+1 with RCC bands - engineer's call.",
+  "Ductile detailing to IS 13920 where applicable; bar bending schedule and structural drawings are outside this pre-check."
+ ],
+ "codes": [
+  "IS 456:2000",
+  "IS 875 (Parts 1-3)",
+  "IS 1893 (Part 1)",
+  "IS 13920",
+  "IS 1904 / IS 2950 (foundations)",
+  "IS 2911 (piles, if needed)",
+  "SP 34"
+ ]
+}

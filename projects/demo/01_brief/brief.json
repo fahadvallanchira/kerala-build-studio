@@ -1,0 +1,23 @@
+{
+ "client": "Sample client",
+ "family": "2 adults, 2 children, 1 parent",
+ "plot": "5.5 cents, 12.2 x 18.3 m, road on north (6 m)",
+ "rooms": [
+  "4 bedrooms (1 on ground floor for parent)",
+  "home office",
+  "pooja",
+  "car porch for 1 car",
+  "open terrace"
+ ],
+ "style": "contemporary tropical, flat roof with deep overhangs",
+ "budget_inr": {
+  "construction": 6500000,
+  "interior": 1500000
+ },
+ "priorities": [
+  "cross ventilation",
+  "ground-floor bedroom",
+  "low maintenance"
+ ],
+ "reference_images": []
+}

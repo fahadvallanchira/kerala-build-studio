@@ -1,0 +1,756 @@
+{
+ "quantities": {
+  "C01": 223.26,
+  "C02": 71.41,
+  "C03": 12.22,
+  "C04": 25.22,
+  "C05": 60.97,
+  "C06": 6638.57,
+  "C07": 485.65,
+  "C08": 51.5,
+  "C09": 288.58,
+  "C10": 38.81,
+  "C11": 755.0,
+  "C12": 269.99,
+  "C13": 217.28,
+  "C14": 798.16,
+  "C15": 360.23,
+  "C16": 168.48,
+  "C17": 38.56,
+  "C18": 83.88,
+  "C20": 1,
+  "C21": 12,
+  "C22": 4,
+  "C23": 28.53,
+  "C24": 167.92,
+  "C25": 9.0,
+  "C28": 129.36,
+  "E01": 67,
+  "E02": 51,
+  "E03": 16,
+  "E04": 8,
+  "E05": 2,
+  "E06": 1,
+  "E08": 1,
+  "P01": 4,
+  "P02": 4,
+  "P03": 2,
+  "P04": 1000,
+  "P05": 1500,
+  "P06": 1,
+  "P07": 1,
+  "P08": 1,
+  "P09": 0,
+  "P10": 1,
+  "P11": 125,
+  "H01": 4.1,
+  "H02": 5,
+  "X01": 61.0,
+  "X02": 1,
+  "X03": 0,
+  "L01": 28.1,
+  "L02": 28.1,
+  "L03": 1,
+  "L04": 0,
+  "L05": 9,
+  "L06": 30,
+  "L07": 10.6,
+  "L08": 27.1,
+  "L09": 2,
+  "L10": 2,
+  "L11": 2,
+  "L12": 8.4,
+  "I01": 3.0,
+  "I02": 15.12,
+  "I03": 2,
+  "I04": 47.63,
+  "I05": 49,
+  "I06": 13,
+  "I07": 3,
+  "I08": 2,
+  "I09": 1,
+  "I10": 1,
+  "I11": 4
+ },
+ "params": {
+  "slab_t": 0.12,
+  "contingency_pct": 5.0,
+  "gst_pct": 18.0,
+  "cess_pct": 1.0,
+  "professional_fee_pct": 5.0,
+  "soft_furnishing_pct": 8.0,
+  "include_ac": true,
+  "include_interiors": true,
+  "include_external": true
+ },
+ "priced": {
+  "rows": [
+   {
+    "code": "C01",
+    "section": "A Civil",
+    "description": "Site clearing and setting out",
+    "unit": "sqm",
+    "qty": 223.26,
+    "rate": 35.0,
+    "amount": 7814
+   },
+   {
+    "code": "C02",
+    "section": "A Civil",
+    "description": "Earthwork excavation for foundations",
+    "unit": "cum",
+    "qty": 71.41,
+    "rate": 450.0,
+    "amount": 32134
+   },
+   {
+    "code": "C03",
+    "section": "A Civil",
+    "description": "PCC 1:4:8 below footings and floors",
+    "unit": "cum",
+    "qty": 12.22,
+    "rate": 6800.0,
+    "amount": 83096
+   },
+   {
+    "code": "C04",
+    "section": "A Civil",
+    "description": "Random rubble masonry in foundation and basement",
+    "unit": "cum",
+    "qty": 25.22,
+    "rate": 6200.0,
+    "amount": 156364
+   },
+   {
+    "code": "C05",
+    "section": "A Civil",
+    "description": "RCC M25 ready-mix placed and cured (footings columns beams slabs stair)",
+    "unit": "cum",
+    "qty": 60.97,
+    "rate": 9500.0,
+    "amount": 579215
+   },
+   {
+    "code": "C06",
+    "section": "A Civil",
+    "description": "Reinforcement steel Fe 500D cut bent and tied",
+    "unit": "kg",
+    "qty": 6638.57,
+    "rate": 92.0,
+    "amount": 610748
+   },
+   {
+    "code": "C07",
+    "section": "A Civil",
+    "description": "Formwork and centering",
+    "unit": "sqm",
+    "qty": 485.65,
+    "rate": 650.0,
+    "amount": 315672
+   },
+   {
+    "code": "C08",
+    "section": "A Civil",
+    "description": "Solid concrete block / laterite masonry 200-230 thick in CM 1:6",
+    "unit": "cum",
+    "qty": 51.5,
+    "rate": 7800.0,
+    "amount": 401700
+   },
+   {
+    "code": "C09",
+    "section": "A Civil",
+    "description": "Block partition 100-115 thick in CM 1:4 (incl. parapets)",
+    "unit": "sqm",
+    "qty": 288.58,
+    "rate": 1050.0,
+    "amount": 303009
+   },
+   {
+    "code": "C10",
+    "section": "A Civil",
+    "description": "Plinth filling with approved earth compacted",
+    "unit": "cum",
+    "qty": 38.81,
+    "rate": 900.0,
+    "amount": 34929
+   },
+   {
+    "code": "C11",
+    "section": "A Civil",
+    "description": "Internal wall plaster 12 mm CM 1:4",
+    "unit": "sqm",
+    "qty": 755.0,
+    "rate": 420.0,
+    "amount": 317100
+   },
+   {
+    "code": "C12",
+    "section": "A Civil",
+    "description": "External plaster 20 mm with waterproofing compound",
+    "unit": "sqm",
+    "qty": 269.99,
+    "rate": 560.0,
+    "amount": 151194
+   },
+   {
+    "code": "C13",
+    "section": "A Civil",
+    "description": "Ceiling plaster 9 mm",
+    "unit": "sqm",
+    "qty": 217.28,
+    "rate": 450.0,
+    "amount": 97776
+   },
+   {
+    "code": "C14",
+    "section": "A Civil",
+    "description": "Putty primer and two coats interior emulsion",
+    "unit": "sqm",
+    "qty": 798.16,
+    "rate": 260.0,
+    "amount": 207522
+   },
+   {
+    "code": "C15",
+    "section": "A Civil",
+    "description": "Exterior weatherproof paint system",
+    "unit": "sqm",
+    "qty": 360.23,
+    "rate": 240.0,
+    "amount": 86455
+   },
+   {
+    "code": "C16",
+    "section": "A Civil",
+    "description": "Vitrified tile flooring 600x600 with skirting",
+    "unit": "sqm",
+    "qty": 168.48,
+    "rate": 1650.0,
+    "amount": 277992
+   },
+   {
+    "code": "C17",
+    "section": "A Civil",
+    "description": "Anti-skid ceramic flooring in wet areas",
+    "unit": "sqm",
+    "qty": 38.56,
+    "rate": 1450.0,
+    "amount": 55912
+   },
+   {
+    "code": "C18",
+    "section": "A Civil",
+    "description": "Glazed wall tile dado in toilets and kitchen",
+    "unit": "sqm",
+    "qty": 83.88,
+    "rate": 1500.0,
+    "amount": 125820
+   },
+   {
+    "code": "C20",
+    "section": "A Civil",
+    "description": "Main door teak with frame and hardware",
+    "unit": "no",
+    "qty": 1,
+    "rate": 65000.0,
+    "amount": 65000
+   },
+   {
+    "code": "C21",
+    "section": "A Civil",
+    "description": "Internal door engineered/flush with frame and hardware",
+    "unit": "no",
+    "qty": 12,
+    "rate": 22000.0,
+    "amount": 264000
+   },
+   {
+    "code": "C22",
+    "section": "A Civil",
+    "description": "Toilet door FRP/WPC with frame",
+    "unit": "no",
+    "qty": 4,
+    "rate": 11000.0,
+    "amount": 44000
+   },
+   {
+    "code": "C23",
+    "section": "A Civil",
+    "description": "uPVC / aluminium windows with glass and MS safety grill",
+    "unit": "sqm",
+    "qty": 28.53,
+    "rate": 9500.0,
+    "amount": 271035
+   },
+   {
+    "code": "C24",
+    "section": "A Civil",
+    "description": "Waterproofing to wet areas and open terraces",
+    "unit": "sqm",
+    "qty": 167.92,
+    "rate": 650.0,
+    "amount": 109148
+   },
+   {
+    "code": "C25",
+    "section": "A Civil",
+    "description": "Staircase handrail SS/MS",
+    "unit": "rm",
+    "qty": 9.0,
+    "rate": 4500.0,
+    "amount": 40500
+   },
+   {
+    "code": "C28",
+    "section": "A Civil",
+    "description": "Roof screed to slope with weathering course",
+    "unit": "sqm",
+    "qty": 129.36,
+    "rate": 480.0,
+    "amount": 62093
+   },
+   {
+    "code": "E01",
+    "section": "B Electrical",
+    "description": "Light / fan / exhaust point wiring complete",
+    "unit": "no",
+    "qty": 67,
+    "rate": 1150.0,
+    "amount": 77050
+   },
+   {
+    "code": "E02",
+    "section": "B Electrical",
+    "description": "6 A socket point",
+    "unit": "no",
+    "qty": 51,
+    "rate": 950.0,
+    "amount": 48450
+   },
+   {
+    "code": "E03",
+    "section": "B Electrical",
+    "description": "16 A power point",
+    "unit": "no",
+    "qty": 16,
+    "rate": 2100.0,
+    "amount": 33600
+   },
+   {
+    "code": "E04",
+    "section": "B Electrical",
+    "description": "AC / geyser point with dedicated circuit",
+    "unit": "no",
+    "qty": 8,
+    "rate": 4200.0,
+    "amount": 33600
+   },
+   {
+    "code": "E05",
+    "section": "B Electrical",
+    "description": "Distribution boards with MCBs and RCCBs",
+    "unit": "no",
+    "qty": 2,
+    "rate": 24000.0,
+    "amount": 48000
+   },
+   {
+    "code": "E06",
+    "section": "B Electrical",
+    "description": "Service connection mains cable meter board and earthing",
+    "unit": "ls",
+    "qty": 1,
+    "rate": 95000.0,
+    "amount": 95000
+   },
+   {
+    "code": "E08",
+    "section": "B Electrical",
+    "description": "EV charging point provision",
+    "unit": "no",
+    "qty": 1,
+    "rate": 12000.0,
+    "amount": 12000
+   },
+   {
+    "code": "P01",
+    "section": "C Plumbing",
+    "description": "Sanitary ware and CP fittings per toilet",
+    "unit": "no",
+    "qty": 4,
+    "rate": 65000.0,
+    "amount": 260000
+   },
+   {
+    "code": "P02",
+    "section": "C Plumbing",
+    "description": "Internal water supply and drainage piping per toilet",
+    "unit": "no",
+    "qty": 4,
+    "rate": 38000.0,
+    "amount": 152000
+   },
+   {
+    "code": "P03",
+    "section": "C Plumbing",
+    "description": "Kitchen / utility sink and plumbing",
+    "unit": "no",
+    "qty": 2,
+    "rate": 22000.0,
+    "amount": 44000
+   },
+   {
+    "code": "P04",
+    "section": "C Plumbing",
+    "description": "Overhead water tank with stand and connections",
+    "unit": "litre",
+    "qty": 1000,
+    "rate": 12.0,
+    "amount": 12000
+   },
+   {
+    "code": "P05",
+    "section": "C Plumbing",
+    "description": "Underground sump",
+    "unit": "litre",
+    "qty": 1500,
+    "rate": 22.0,
+    "amount": 33000
+   },
+   {
+    "code": "P06",
+    "section": "C Plumbing",
+    "description": "Pump set with controls",
+    "unit": "no",
+    "qty": 1,
+    "rate": 28000.0,
+    "amount": 28000
+   },
+   {
+    "code": "P07",
+    "section": "C Plumbing",
+    "description": "Septic tank and soak pit",
+    "unit": "ls",
+    "qty": 1,
+    "rate": 145000.0,
+    "amount": 145000
+   },
+   {
+    "code": "P08",
+    "section": "C Plumbing",
+    "description": "External drainage chambers and rainwater pipes",
+    "unit": "ls",
+    "qty": 1,
+    "rate": 90000.0,
+    "amount": 90000
+   },
+   {
+    "code": "P10",
+    "section": "C Plumbing",
+    "description": "Rainwater recharge pit",
+    "unit": "ls",
+    "qty": 1,
+    "rate": 35000.0,
+    "amount": 35000
+   },
+   {
+    "code": "P11",
+    "section": "C Plumbing",
+    "description": "Solar water heater installed",
+    "unit": "litre",
+    "qty": 125,
+    "rate": 320.0,
+    "amount": 40000
+   },
+   {
+    "code": "H01",
+    "section": "D HVAC",
+    "description": "Inverter split AC 5-star supplied and installed",
+    "unit": "TR",
+    "qty": 4.1,
+    "rate": 36000.0,
+    "amount": 147600
+   },
+   {
+    "code": "H02",
+    "section": "D HVAC",
+    "description": "Exhaust fan with louvre",
+    "unit": "no",
+    "qty": 5,
+    "rate": 2800.0,
+    "amount": 14000
+   },
+   {
+    "code": "X01",
+    "section": "E External",
+    "description": "Compound wall 1.5 m high plastered and painted",
+    "unit": "rm",
+    "qty": 61.0,
+    "rate": 6500.0,
+    "amount": 396500
+   },
+   {
+    "code": "X02",
+    "section": "E External",
+    "description": "Entrance gate",
+    "unit": "ls",
+    "qty": 1,
+    "rate": 85000.0,
+    "amount": 85000
+   },
+   {
+    "code": "I01",
+    "section": "F Interiors",
+    "description": "Modular kitchen base + wall units with granite counter",
+    "unit": "rm",
+    "qty": 3.0,
+    "rate": 32000.0,
+    "amount": 96000
+   },
+   {
+    "code": "I02",
+    "section": "F Interiors",
+    "description": "Wardrobes and built-in storage",
+    "unit": "sqm",
+    "qty": 15.12,
+    "rate": 16500.0,
+    "amount": 249480
+   },
+   {
+    "code": "I03",
+    "section": "F Interiors",
+    "description": "TV / feature wall unit",
+    "unit": "no",
+    "qty": 2,
+    "rate": 65000.0,
+    "amount": 130000
+   },
+   {
+    "code": "I04",
+    "section": "F Interiors",
+    "description": "Gypsum false ceiling with cove",
+    "unit": "sqm",
+    "qty": 47.63,
+    "rate": 1150.0,
+    "amount": 54774
+   },
+   {
+    "code": "I05",
+    "section": "F Interiors",
+    "description": "Light fittings",
+    "unit": "no",
+    "qty": 49,
+    "rate": 1400.0,
+    "amount": 68600
+   },
+   {
+    "code": "I06",
+    "section": "F Interiors",
+    "description": "Ceiling fans (BLDC)",
+    "unit": "no",
+    "qty": 13,
+    "rate": 4200.0,
+    "amount": 54600
+   },
+   {
+    "code": "I07",
+    "section": "F Interiors",
+    "description": "Bed with side tables and mattress",
+    "unit": "no",
+    "qty": 3,
+    "rate": 55000.0,
+    "amount": 165000
+   },
+   {
+    "code": "I08",
+    "section": "F Interiors",
+    "description": "Sofa set",
+    "unit": "no",
+    "qty": 2,
+    "rate": 85000.0,
+    "amount": 170000
+   },
+   {
+    "code": "I09",
+    "section": "F Interiors",
+    "description": "Dining set",
+    "unit": "no",
+    "qty": 1,
+    "rate": 70000.0,
+    "amount": 70000
+   },
+   {
+    "code": "I10",
+    "section": "F Interiors",
+    "description": "Study / work desk with chair",
+    "unit": "no",
+    "qty": 1,
+    "rate": 28000.0,
+    "amount": 28000
+   },
+   {
+    "code": "I11",
+    "section": "F Interiors",
+    "description": "Vanity and mirror per toilet",
+    "unit": "no",
+    "qty": 4,
+    "rate": 22000.0,
+    "amount": 88000
+   },
+   {
+    "code": "L01",
+    "section": "G Landscape",
+    "description": "Lawn turfing incl. levelling",
+    "unit": "sqm",
+    "qty": 28.1,
+    "rate": 180.0,
+    "amount": 5058
+   },
+   {
+    "code": "L02",
+    "section": "G Landscape",
+    "description": "Planting bed preparation with manure and mulch",
+    "unit": "sqm",
+    "qty": 28.1,
+    "rate": 450.0,
+    "amount": 12645
+   },
+   {
+    "code": "L03",
+    "section": "G Landscape",
+    "description": "Feature / shade tree sapling 6-8 ft planted and staked",
+    "unit": "no",
+    "qty": 1,
+    "rate": 3500.0,
+    "amount": 3500
+   },
+   {
+    "code": "L05",
+    "section": "G Landscape",
+    "description": "Bamboo screen clump with root barrier",
+    "unit": "no",
+    "qty": 9,
+    "rate": 1800.0,
+    "amount": 16200
+   },
+   {
+    "code": "L06",
+    "section": "G Landscape",
+    "description": "Shrubs and climbers planted",
+    "unit": "no",
+    "qty": 30,
+    "rate": 250.0,
+    "amount": 7500
+   },
+   {
+    "code": "L07",
+    "section": "G Landscape",
+    "description": "Permeable interlocking / grass pavers on compacted base",
+    "unit": "sqm",
+    "qty": 10.6,
+    "rate": 1150.0,
+    "amount": 12190
+   },
+   {
+    "code": "L08",
+    "section": "G Landscape",
+    "description": "Plinth protection apron PCC with tile / stone",
+    "unit": "sqm",
+    "qty": 27.1,
+    "rate": 950.0,
+    "amount": 25745
+   },
+   {
+    "code": "L09",
+    "section": "G Landscape",
+    "description": "Garden light with cabling",
+    "unit": "no",
+    "qty": 2,
+    "rate": 3200.0,
+    "amount": 6400
+   },
+   {
+    "code": "L10",
+    "section": "G Landscape",
+    "description": "Garden tap with supply line",
+    "unit": "no",
+    "qty": 2,
+    "rate": 2500.0,
+    "amount": 5000
+   },
+   {
+    "code": "L11",
+    "section": "G Landscape",
+    "description": "Yard drain gully with connection",
+    "unit": "no",
+    "qty": 2,
+    "rate": 6500.0,
+    "amount": 13000
+   },
+   {
+    "code": "L12",
+    "section": "G Landscape",
+    "description": "Good earth / topsoil 150 mm",
+    "unit": "cum",
+    "qty": 8.4,
+    "rate": 1400.0,
+    "amount": 11760
+   },
+   {
+    "code": "I12",
+    "section": "F Interiors",
+    "description": "Soft furnishings and decor (8.0 % of interiors)",
+    "unit": "ls",
+    "qty": 1,
+    "rate": 93956,
+    "amount": 93956
+   }
+  ],
+  "sections": {
+   "A Civil": 4700230,
+   "B Electrical": 347700,
+   "C Plumbing": 839000,
+   "D HVAC": 161600,
+   "E External": 481500,
+   "F Interiors": 1268411,
+   "G Landscape": 118998
+  },
+  "building_cost": 6048530,
+  "works_total": 7917438,
+  "contingency": 395872,
+  "gst": 1496396,
+  "cess": 60485,
+  "professional_fee": 302426,
+  "grand_total": 10172618,
+  "rate_per_sqft_building": 2586,
+  "built_up_sqft": 2339,
+  "budget": {
+   "construction": 6500000,
+   "interior": 1500000
+  },
+  "budget_check": {
+   "construction": {
+    "budget": 6500000,
+    "estimate": 6649028,
+    "over": 149028
+   },
+   "interior": {
+    "budget": 1500000,
+    "estimate": 1268411,
+    "over": -231589
+   }
+  }
+ },
+ "basis": {
+  "rcc_m3": {
+   "slab": 26.07,
+   "beam": 13.44,
+   "lintel": 2.14,
+   "column": 7.64,
+   "footing": 10.08,
+   "stair": 1.6
+  },
+  "steel_kg": 6639
+ }
+}

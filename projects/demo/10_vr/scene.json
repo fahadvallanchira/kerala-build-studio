@@ -1,0 +1,2908 @@
+{
+ "project": "Sample Villa - Kakkanad",
+ "levels": [
+  {
+   "id": "GF",
+   "name": "Ground Floor",
+   "elevation": 0.45,
+   "height": 3.15
+  },
+  {
+   "id": "FF",
+   "name": "First Floor",
+   "elevation": 3.6,
+   "height": 3.15
+  }
+ ],
+ "rooms": [
+  {
+   "id": "GF-POR",
+   "name": "Car Porch",
+   "type": "porch",
+   "level": "GF",
+   "poly": [
+    [
+     1.2,
+     10.4
+    ],
+    [
+     4.4,
+     10.4
+    ],
+    [
+     4.4,
+     15.0
+    ],
+    [
+     1.2,
+     15.0
+    ]
+   ]
+  },
+  {
+   "id": "GF-SIT",
+   "name": "Sit-out",
+   "type": "sitout",
+   "level": "GF",
+   "poly": [
+    [
+     4.4,
+     12.8
+    ],
+    [
+     6.8,
+     12.8
+    ],
+    [
+     6.8,
+     15.0
+    ],
+    [
+     4.4,
+     15.0
+    ]
+   ]
+  },
+  {
+   "id": "GF-LIV",
+   "name": "Living",
+   "type": "living",
+   "level": "GF",
+   "poly": [
+    [
+     6.8,
+     10.4
+    ],
+    [
+     11.0,
+     10.4
+    ],
+    [
+     11.0,
+     15.0
+    ],
+    [
+     6.8,
+     15.0
+    ]
+   ]
+  },
+  {
+   "id": "GF-OFF",
+   "name": "Home Office",
+   "type": "office",
+   "level": "GF",
+   "poly": [
+    [
+     4.4,
+     10.4
+    ],
+    [
+     6.8,
+     10.4
+    ],
+    [
+     6.8,
+     12.8
+    ],
+    [
+     4.4,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "GF-HAL",
+   "name": "Hall",
+   "type": "hall",
+   "level": "GF",
+   "poly": [
+    [
+     4.4,
+     5.6
+    ],
+    [
+     6.8,
+     5.6
+    ],
+    [
+     6.8,
+     10.4
+    ],
+    [
+     4.4,
+     10.4
+    ]
+   ]
+  },
+  {
+   "id": "GF-STR",
+   "name": "Stair",
+   "type": "stair",
+   "level": "GF",
+   "poly": [
+    [
+     1.2,
+     7.2
+    ],
+    [
+     4.4,
+     7.2
+    ],
+    [
+     4.4,
+     10.4
+    ],
+    [
+     1.2,
+     10.4
+    ]
+   ]
+  },
+  {
+   "id": "GF-DIN",
+   "name": "Dining",
+   "type": "dining",
+   "level": "GF",
+   "poly": [
+    [
+     6.8,
+     6.6
+    ],
+    [
+     11.0,
+     6.6
+    ],
+    [
+     11.0,
+     10.4
+    ],
+    [
+     6.8,
+     10.4
+    ]
+   ]
+  },
+  {
+   "id": "GF-KIT",
+   "name": "Kitchen",
+   "type": "kitchen",
+   "level": "GF",
+   "poly": [
+    [
+     6.8,
+     3.4
+    ],
+    [
+     11.0,
+     3.4
+    ],
+    [
+     11.0,
+     6.6
+    ],
+    [
+     6.8,
+     6.6
+    ]
+   ]
+  },
+  {
+   "id": "GF-WRK",
+   "name": "Work Area",
+   "type": "work_area",
+   "level": "GF",
+   "poly": [
+    [
+     6.8,
+     1.8
+    ],
+    [
+     11.0,
+     1.8
+    ],
+    [
+     11.0,
+     3.4
+    ],
+    [
+     6.8,
+     3.4
+    ]
+   ]
+  },
+  {
+   "id": "GF-BD3",
+   "name": "Bedroom 3",
+   "type": "bedroom",
+   "level": "GF",
+   "poly": [
+    [
+     1.2,
+     1.8
+    ],
+    [
+     4.4,
+     1.8
+    ],
+    [
+     4.4,
+     5.6
+    ],
+    [
+     1.2,
+     5.6
+    ]
+   ]
+  },
+  {
+   "id": "GF-T3",
+   "name": "Bed 3 Bath",
+   "type": "toilet",
+   "level": "GF",
+   "poly": [
+    [
+     1.2,
+     5.6
+    ],
+    [
+     3.2,
+     5.6
+    ],
+    [
+     3.2,
+     7.2
+    ],
+    [
+     1.2,
+     7.2
+    ]
+   ]
+  },
+  {
+   "id": "GF-POO",
+   "name": "Pooja",
+   "type": "pooja",
+   "level": "GF",
+   "poly": [
+    [
+     3.2,
+     5.6
+    ],
+    [
+     4.4,
+     5.6
+    ],
+    [
+     4.4,
+     7.2
+    ],
+    [
+     3.2,
+     7.2
+    ]
+   ]
+  },
+  {
+   "id": "GF-PAS",
+   "name": "Passage",
+   "type": "lobby",
+   "level": "GF",
+   "poly": [
+    [
+     4.4,
+     3.8
+    ],
+    [
+     6.8,
+     3.8
+    ],
+    [
+     6.8,
+     5.6
+    ],
+    [
+     4.4,
+     5.6
+    ]
+   ]
+  },
+  {
+   "id": "GF-T1",
+   "name": "Common Bath",
+   "type": "toilet",
+   "level": "GF",
+   "poly": [
+    [
+     4.4,
+     1.8
+    ],
+    [
+     6.8,
+     1.8
+    ],
+    [
+     6.8,
+     3.8
+    ],
+    [
+     4.4,
+     3.8
+    ]
+   ]
+  },
+  {
+   "id": "FF-MBR",
+   "name": "Master Bedroom",
+   "type": "master_bedroom",
+   "level": "FF",
+   "poly": [
+    [
+     6.8,
+     10.4
+    ],
+    [
+     11.0,
+     10.4
+    ],
+    [
+     11.0,
+     15.0
+    ],
+    [
+     6.8,
+     15.0
+    ]
+   ]
+  },
+  {
+   "id": "FF-MT",
+   "name": "Master Bath",
+   "type": "toilet",
+   "level": "FF",
+   "poly": [
+    [
+     4.4,
+     12.8
+    ],
+    [
+     6.8,
+     12.8
+    ],
+    [
+     6.8,
+     15.0
+    ],
+    [
+     4.4,
+     15.0
+    ]
+   ]
+  },
+  {
+   "id": "FF-DRS",
+   "name": "Dressing",
+   "type": "dressing",
+   "level": "FF",
+   "poly": [
+    [
+     4.4,
+     11.6
+    ],
+    [
+     6.8,
+     11.6
+    ],
+    [
+     6.8,
+     12.8
+    ],
+    [
+     4.4,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "FF-PAS",
+   "name": "Passage",
+   "type": "lobby",
+   "level": "FF",
+   "poly": [
+    [
+     4.4,
+     10.4
+    ],
+    [
+     6.8,
+     10.4
+    ],
+    [
+     6.8,
+     11.6
+    ],
+    [
+     4.4,
+     11.6
+    ]
+   ]
+  },
+  {
+   "id": "FF-BD2",
+   "name": "Bedroom 2",
+   "type": "bedroom",
+   "level": "FF",
+   "poly": [
+    [
+     1.2,
+     10.4
+    ],
+    [
+     4.4,
+     10.4
+    ],
+    [
+     4.4,
+     15.0
+    ],
+    [
+     1.2,
+     15.0
+    ]
+   ]
+  },
+  {
+   "id": "FF-STR",
+   "name": "Stair",
+   "type": "stair",
+   "level": "FF",
+   "poly": [
+    [
+     1.2,
+     7.2
+    ],
+    [
+     4.4,
+     7.2
+    ],
+    [
+     4.4,
+     10.4
+    ],
+    [
+     1.2,
+     10.4
+    ]
+   ]
+  },
+  {
+   "id": "FF-LOB",
+   "name": "Lobby",
+   "type": "lobby",
+   "level": "FF",
+   "poly": [
+    [
+     4.4,
+     5.6
+    ],
+    [
+     6.8,
+     5.6
+    ],
+    [
+     6.8,
+     10.4
+    ],
+    [
+     4.4,
+     10.4
+    ]
+   ]
+  },
+  {
+   "id": "FF-FAM",
+   "name": "Family Lounge",
+   "type": "family",
+   "level": "FF",
+   "poly": [
+    [
+     6.8,
+     6.6
+    ],
+    [
+     11.0,
+     6.6
+    ],
+    [
+     11.0,
+     10.4
+    ],
+    [
+     6.8,
+     10.4
+    ]
+   ]
+  },
+  {
+   "id": "FF-LAU",
+   "name": "Laundry",
+   "type": "laundry",
+   "level": "FF",
+   "poly": [
+    [
+     1.2,
+     5.6
+    ],
+    [
+     2.4,
+     5.6
+    ],
+    [
+     2.4,
+     7.2
+    ],
+    [
+     1.2,
+     7.2
+    ]
+   ]
+  },
+  {
+   "id": "FF-T2",
+   "name": "Common Bath",
+   "type": "toilet",
+   "level": "FF",
+   "poly": [
+    [
+     2.4,
+     5.6
+    ],
+    [
+     4.4,
+     5.6
+    ],
+    [
+     4.4,
+     7.2
+    ],
+    [
+     2.4,
+     7.2
+    ]
+   ]
+  },
+  {
+   "id": "FF-TER",
+   "name": "Open Terrace",
+   "type": "terrace",
+   "level": "FF",
+   "poly": [
+    [
+     1.2,
+     1.8
+    ],
+    [
+     11.0,
+     1.8
+    ],
+    [
+     11.0,
+     6.6
+    ],
+    [
+     6.8,
+     6.6
+    ],
+    [
+     6.8,
+     5.6
+    ],
+    [
+     1.2,
+     5.6
+    ]
+   ]
+  }
+ ],
+ "spawn": {
+  "x": 8.9,
+  "y": 12.7,
+  "level": "GF"
+ },
+ "bounds": [
+  0,
+  0,
+  12.2,
+  18.3
+ ],
+ "mep": [
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-POR",
+   "at": [
+    2.8,
+    11.55
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-POR",
+   "at": [
+    2.8,
+    13.85
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-POR",
+   "at": [
+    4.331,
+    14.901
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s16",
+   "level": "GF",
+   "room": "GF-POR",
+   "at": [
+    3.503,
+    10.514
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-SIT",
+   "at": [
+    5.0,
+    13.9
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-SIT",
+   "at": [
+    6.2,
+    13.9
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "fan",
+   "level": "GF",
+   "room": "GF-SIT",
+   "at": [
+    5.6,
+    13.9
+   ],
+   "z": 2.7
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-SIT",
+   "at": [
+    6.712,
+    14.919
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "GF",
+   "room": "GF-SIT",
+   "at": [
+    6.7,
+    14.633
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-LIV",
+   "at": [
+    7.85,
+    11.55
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-LIV",
+   "at": [
+    7.85,
+    13.85
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-LIV",
+   "at": [
+    9.95,
+    11.55
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-LIV",
+   "at": [
+    9.95,
+    13.85
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "fan",
+   "level": "GF",
+   "room": "GF-LIV",
+   "at": [
+    8.9,
+    11.933
+   ],
+   "z": 2.7
+  },
+  {
+   "sys": "E",
+   "type": "fan",
+   "level": "GF",
+   "room": "GF-LIV",
+   "at": [
+    8.9,
+    13.467
+   ],
+   "z": 2.7
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-LIV",
+   "at": [
+    8.299,
+    10.516
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-LIV",
+   "at": [
+    10.915,
+    10.685
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-LIV",
+   "at": [
+    10.888,
+    13.489
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-LIV",
+   "at": [
+    9.501,
+    14.884
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-LIV",
+   "at": [
+    6.885,
+    14.715
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-LIV",
+   "at": [
+    6.912,
+    11.911
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s16",
+   "level": "GF",
+   "room": "GF-LIV",
+   "at": [
+    9.413,
+    10.517
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "GF",
+   "room": "GF-LIV",
+   "at": [
+    6.887,
+    14.617
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-OFF",
+   "at": [
+    5.6,
+    11.0
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-OFF",
+   "at": [
+    5.6,
+    12.2
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "fan",
+   "level": "GF",
+   "room": "GF-OFF",
+   "at": [
+    5.6,
+    11.6
+   ],
+   "z": 2.7
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-OFF",
+   "at": [
+    5.384,
+    10.518
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-OFF",
+   "at": [
+    6.697,
+    10.942
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-OFF",
+   "at": [
+    6.715,
+    12.715
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-OFF",
+   "at": [
+    4.942,
+    12.697
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-OFF",
+   "at": [
+    4.518,
+    11.384
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s16",
+   "level": "GF",
+   "room": "GF-OFF",
+   "at": [
+    5.816,
+    10.518
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "GF",
+   "room": "GF-OFF",
+   "at": [
+    6.24,
+    10.504
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "H",
+   "type": "ac_indoor",
+   "level": "GF",
+   "room": "GF-OFF",
+   "at": [
+    5.6,
+    12.6
+   ],
+   "z": 2.3,
+   "tr": 0.8
+  },
+  {
+   "sys": "H",
+   "type": "ac_outdoor",
+   "level": "GF",
+   "room": "GF-OFF",
+   "at": [
+    5.6,
+    13.25
+   ],
+   "z": 0.6,
+   "tr": 0.8
+  },
+  {
+   "sys": "E",
+   "type": "ac_point",
+   "level": "GF",
+   "room": "GF-OFF",
+   "at": [
+    5.427,
+    12.682
+   ],
+   "z": 2.2
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-HAL",
+   "at": [
+    5.6,
+    6.8
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-HAL",
+   "at": [
+    5.6,
+    9.2
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "fan",
+   "level": "GF",
+   "room": "GF-HAL",
+   "at": [
+    5.6,
+    8.0
+   ],
+   "z": 2.7
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-HAL",
+   "at": [
+    6.746,
+    10.293
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "GF",
+   "room": "GF-HAL",
+   "at": [
+    6.266,
+    10.285
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-STR",
+   "at": [
+    2.0,
+    8.8
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-STR",
+   "at": [
+    3.6,
+    8.8
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-DIN",
+   "at": [
+    7.85,
+    8.5
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-DIN",
+   "at": [
+    9.95,
+    8.5
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "fan",
+   "level": "GF",
+   "room": "GF-DIN",
+   "at": [
+    8.9,
+    8.5
+   ],
+   "z": 2.7
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-DIN",
+   "at": [
+    9.432,
+    6.715
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-DIN",
+   "at": [
+    10.911,
+    10.319
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-DIN",
+   "at": [
+    6.913,
+    9.226
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s16",
+   "level": "GF",
+   "room": "GF-DIN",
+   "at": [
+    9.181,
+    6.719
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "GF",
+   "room": "GF-DIN",
+   "at": [
+    9.606,
+    6.712
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-KIT",
+   "at": [
+    7.5,
+    5.0
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-KIT",
+   "at": [
+    8.9,
+    5.0
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-KIT",
+   "at": [
+    10.3,
+    5.0
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-KIT",
+   "at": [
+    8.669,
+    3.519
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-KIT",
+   "at": [
+    10.881,
+    4.764
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-KIT",
+   "at": [
+    9.131,
+    6.481
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-KIT",
+   "at": [
+    6.919,
+    5.236
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s16",
+   "level": "GF",
+   "room": "GF-KIT",
+   "at": [
+    7.438,
+    3.486
+   ],
+   "z": 1.1
+  },
+  {
+   "sys": "E",
+   "type": "s16",
+   "level": "GF",
+   "room": "GF-KIT",
+   "at": [
+    10.903,
+    3.526
+   ],
+   "z": 1.1
+  },
+  {
+   "sys": "E",
+   "type": "s16",
+   "level": "GF",
+   "room": "GF-KIT",
+   "at": [
+    10.362,
+    6.514
+   ],
+   "z": 1.1
+  },
+  {
+   "sys": "E",
+   "type": "s16",
+   "level": "GF",
+   "room": "GF-KIT",
+   "at": [
+    6.897,
+    6.474
+   ],
+   "z": 1.1
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "GF",
+   "room": "GF-KIT",
+   "at": [
+    9.599,
+    6.491
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "H",
+   "type": "exhaust",
+   "level": "GF",
+   "room": "GF-KIT",
+   "at": [
+    10.909,
+    5.918
+   ],
+   "z": 2.3
+  },
+  {
+   "sys": "P",
+   "type": "sink",
+   "level": "GF",
+   "room": "GF-KIT",
+   "at": [
+    10.709,
+    5.459
+   ],
+   "z": 0.4
+  },
+  {
+   "sys": "P",
+   "type": "stack",
+   "level": "GF",
+   "room": "GF-KIT",
+   "at": [
+    11.2,
+    4.2
+   ],
+   "z": 0.0,
+   "kind": "waste"
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-WRK",
+   "at": [
+    8.9,
+    2.6
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-WRK",
+   "at": [
+    9.615,
+    1.885
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-WRK",
+   "at": [
+    8.185,
+    3.315
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s16",
+   "level": "GF",
+   "room": "GF-WRK",
+   "at": [
+    7.771,
+    1.865
+   ],
+   "z": 1.1
+  },
+  {
+   "sys": "E",
+   "type": "s16",
+   "level": "GF",
+   "room": "GF-WRK",
+   "at": [
+    10.029,
+    3.335
+   ],
+   "z": 1.1
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "GF",
+   "room": "GF-WRK",
+   "at": [
+    10.59,
+    3.351
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "P",
+   "type": "sink",
+   "level": "GF",
+   "room": "GF-WRK",
+   "at": [
+    8.619,
+    2.066
+   ],
+   "z": 0.4
+  },
+  {
+   "sys": "P",
+   "type": "washing_machine",
+   "level": "GF",
+   "room": "GF-WRK",
+   "at": [
+    9.907,
+    1.961
+   ],
+   "z": 0.4
+  },
+  {
+   "sys": "P",
+   "type": "stack",
+   "level": "GF",
+   "room": "GF-WRK",
+   "at": [
+    7.85,
+    1.6
+   ],
+   "z": 0.0,
+   "kind": "waste"
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-BD3",
+   "at": [
+    2.8,
+    2.75
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-BD3",
+   "at": [
+    2.8,
+    4.65
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "fan",
+   "level": "GF",
+   "room": "GF-BD3",
+   "at": [
+    2.8,
+    3.7
+   ],
+   "z": 2.7
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-BD3",
+   "at": [
+    2.941,
+    1.92
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-BD3",
+   "at": [
+    4.281,
+    3.839
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-BD3",
+   "at": [
+    2.659,
+    5.48
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-BD3",
+   "at": [
+    1.319,
+    3.561
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s16",
+   "level": "GF",
+   "room": "GF-BD3",
+   "at": [
+    3.269,
+    1.916
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "GF",
+   "room": "GF-BD3",
+   "at": [
+    4.318,
+    5.313
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "H",
+   "type": "ac_indoor",
+   "level": "GF",
+   "room": "GF-BD3",
+   "at": [
+    2.8,
+    2.0
+   ],
+   "z": 2.3,
+   "tr": 0.8
+  },
+  {
+   "sys": "H",
+   "type": "ac_outdoor",
+   "level": "GF",
+   "room": "GF-BD3",
+   "at": [
+    2.8,
+    1.35
+   ],
+   "z": 0.6,
+   "tr": 0.8
+  },
+  {
+   "sys": "E",
+   "type": "ac_point",
+   "level": "GF",
+   "room": "GF-BD3",
+   "at": [
+    2.56,
+    1.919
+   ],
+   "z": 2.2
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-T3",
+   "at": [
+    2.2,
+    6.4
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-T3",
+   "at": [
+    3.106,
+    7.125
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "GF",
+   "room": "GF-T3",
+   "at": [
+    2.751,
+    5.695
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "H",
+   "type": "exhaust",
+   "level": "GF",
+   "room": "GF-T3",
+   "at": [
+    1.29,
+    6.837
+   ],
+   "z": 2.3
+  },
+  {
+   "sys": "E",
+   "type": "geyser",
+   "level": "GF",
+   "room": "GF-T3",
+   "at": [
+    1.305,
+    5.899
+   ],
+   "z": 2.1
+  },
+  {
+   "sys": "P",
+   "type": "wc",
+   "level": "GF",
+   "room": "GF-T3",
+   "at": [
+    1.474,
+    6.077
+   ],
+   "z": 0.4
+  },
+  {
+   "sys": "P",
+   "type": "basin",
+   "level": "GF",
+   "room": "GF-T3",
+   "at": [
+    1.499,
+    6.338
+   ],
+   "z": 0.4
+  },
+  {
+   "sys": "P",
+   "type": "shower",
+   "level": "GF",
+   "room": "GF-T3",
+   "at": [
+    1.49,
+    6.589
+   ],
+   "z": 0.4
+  },
+  {
+   "sys": "P",
+   "type": "floor_trap",
+   "level": "GF",
+   "room": "GF-T3",
+   "at": [
+    2.2,
+    6.4
+   ],
+   "z": 0.0
+  },
+  {
+   "sys": "P",
+   "type": "stack",
+   "level": "GF",
+   "room": "GF-T3",
+   "at": [
+    1.0,
+    6.0
+   ],
+   "z": 0.0,
+   "kind": "soil"
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-POO",
+   "at": [
+    3.8,
+    6.4
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-POO",
+   "at": [
+    4.328,
+    7.104
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "GF",
+   "room": "GF-POO",
+   "at": [
+    4.319,
+    6.962
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-PAS",
+   "at": [
+    5.0,
+    4.7
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-PAS",
+   "at": [
+    6.2,
+    4.7
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "fan",
+   "level": "GF",
+   "room": "GF-PAS",
+   "at": [
+    5.6,
+    4.7
+   ],
+   "z": 2.7
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-PAS",
+   "at": [
+    6.704,
+    5.528
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "GF",
+   "room": "GF-PAS",
+   "at": [
+    4.504,
+    5.34
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "GF",
+   "room": "GF-T1",
+   "at": [
+    5.6,
+    2.8
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "GF",
+   "room": "GF-T1",
+   "at": [
+    6.708,
+    3.723
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "GF",
+   "room": "GF-T1",
+   "at": [
+    6.161,
+    3.698
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "H",
+   "type": "exhaust",
+   "level": "GF",
+   "room": "GF-T1",
+   "at": [
+    6.262,
+    1.881
+   ],
+   "z": 2.3
+  },
+  {
+   "sys": "E",
+   "type": "geyser",
+   "level": "GF",
+   "room": "GF-T1",
+   "at": [
+    4.837,
+    1.892
+   ],
+   "z": 2.1
+  },
+  {
+   "sys": "P",
+   "type": "wc",
+   "level": "GF",
+   "room": "GF-T1",
+   "at": [
+    5.1,
+    2.05
+   ],
+   "z": 0.4
+  },
+  {
+   "sys": "P",
+   "type": "basin",
+   "level": "GF",
+   "room": "GF-T1",
+   "at": [
+    5.506,
+    2.097
+   ],
+   "z": 0.4
+  },
+  {
+   "sys": "P",
+   "type": "shower",
+   "level": "GF",
+   "room": "GF-T1",
+   "at": [
+    5.889,
+    2.079
+   ],
+   "z": 0.4
+  },
+  {
+   "sys": "P",
+   "type": "floor_trap",
+   "level": "GF",
+   "room": "GF-T1",
+   "at": [
+    5.6,
+    2.8
+   ],
+   "z": 0.0
+  },
+  {
+   "sys": "P",
+   "type": "stack",
+   "level": "GF",
+   "room": "GF-T1",
+   "at": [
+    5.0,
+    1.6
+   ],
+   "z": 0.0,
+   "kind": "soil"
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-MBR",
+   "at": [
+    8.9,
+    11.167
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-MBR",
+   "at": [
+    8.9,
+    12.7
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-MBR",
+   "at": [
+    8.9,
+    14.233
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "fan",
+   "level": "FF",
+   "room": "FF-MBR",
+   "at": [
+    8.9,
+    12.7
+   ],
+   "z": 2.7
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-MBR",
+   "at": [
+    8.578,
+    10.519
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-MBR",
+   "at": [
+    10.896,
+    11.54
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-MBR",
+   "at": [
+    10.919,
+    14.911
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-MBR",
+   "at": [
+    7.543,
+    14.898
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-MBR",
+   "at": [
+    6.916,
+    12.19
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s16",
+   "level": "FF",
+   "room": "FF-MBR",
+   "at": [
+    9.413,
+    10.517
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "FF",
+   "room": "FF-MBR",
+   "at": [
+    6.905,
+    11.598
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "H",
+   "type": "ac_indoor",
+   "level": "FF",
+   "room": "FF-MBR",
+   "at": [
+    8.9,
+    14.8
+   ],
+   "z": 2.3,
+   "tr": 1.5
+  },
+  {
+   "sys": "H",
+   "type": "ac_outdoor",
+   "level": "FF",
+   "room": "FF-MBR",
+   "at": [
+    8.9,
+    15.45
+   ],
+   "z": 0.3,
+   "tr": 1.5
+  },
+  {
+   "sys": "E",
+   "type": "ac_point",
+   "level": "FF",
+   "room": "FF-MBR",
+   "at": [
+    8.581,
+    14.881
+   ],
+   "z": 2.2
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-MT",
+   "at": [
+    5.6,
+    13.9
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-MT",
+   "at": [
+    6.712,
+    14.919
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "FF",
+   "room": "FF-MT",
+   "at": [
+    6.166,
+    12.904
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "H",
+   "type": "exhaust",
+   "level": "FF",
+   "room": "FF-MT",
+   "at": [
+    6.265,
+    14.916
+   ],
+   "z": 2.3
+  },
+  {
+   "sys": "E",
+   "type": "geyser",
+   "level": "FF",
+   "room": "FF-MT",
+   "at": [
+    4.833,
+    14.905
+   ],
+   "z": 2.1
+  },
+  {
+   "sys": "P",
+   "type": "wc",
+   "level": "FF",
+   "room": "FF-MT",
+   "at": [
+    5.089,
+    14.743
+   ],
+   "z": 0.4
+  },
+  {
+   "sys": "P",
+   "type": "basin",
+   "level": "FF",
+   "room": "FF-MT",
+   "at": [
+    5.503,
+    14.702
+   ],
+   "z": 0.4
+  },
+  {
+   "sys": "P",
+   "type": "shower",
+   "level": "FF",
+   "room": "FF-MT",
+   "at": [
+    5.897,
+    14.718
+   ],
+   "z": 0.4
+  },
+  {
+   "sys": "P",
+   "type": "floor_trap",
+   "level": "FF",
+   "room": "FF-MT",
+   "at": [
+    5.6,
+    13.9
+   ],
+   "z": 0.0
+  },
+  {
+   "sys": "P",
+   "type": "stack",
+   "level": "FF",
+   "room": "FF-MT",
+   "at": [
+    5.0,
+    15.2
+   ],
+   "z": 0.0,
+   "kind": "soil"
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-DRS",
+   "at": [
+    5.6,
+    12.2
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-DRS",
+   "at": [
+    6.693,
+    12.746
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "FF",
+   "room": "FF-DRS",
+   "at": [
+    6.691,
+    12.691
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-PAS",
+   "at": [
+    5.0,
+    11.0
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-PAS",
+   "at": [
+    6.2,
+    11.0
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "fan",
+   "level": "FF",
+   "room": "FF-PAS",
+   "at": [
+    5.6,
+    11.0
+   ],
+   "z": 2.7
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-PAS",
+   "at": [
+    6.693,
+    11.546
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "FF",
+   "room": "FF-PAS",
+   "at": [
+    6.691,
+    11.491
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-BD2",
+   "at": [
+    2.8,
+    11.55
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-BD2",
+   "at": [
+    2.8,
+    13.85
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "fan",
+   "level": "FF",
+   "room": "FF-BD2",
+   "at": [
+    2.8,
+    12.7
+   ],
+   "z": 2.7
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-BD2",
+   "at": [
+    3.132,
+    10.519
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-BD2",
+   "at": [
+    4.283,
+    13.024
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-BD2",
+   "at": [
+    2.468,
+    14.881
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-BD2",
+   "at": [
+    1.317,
+    12.376
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s16",
+   "level": "FF",
+   "room": "FF-BD2",
+   "at": [
+    3.503,
+    10.514
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "FF",
+   "room": "FF-BD2",
+   "at": [
+    4.303,
+    11.61
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "H",
+   "type": "ac_indoor",
+   "level": "FF",
+   "room": "FF-BD2",
+   "at": [
+    2.8,
+    14.8
+   ],
+   "z": 2.3,
+   "tr": 1.0
+  },
+  {
+   "sys": "H",
+   "type": "ac_outdoor",
+   "level": "FF",
+   "room": "FF-BD2",
+   "at": [
+    2.8,
+    15.45
+   ],
+   "z": 0.3,
+   "tr": 1.0
+  },
+  {
+   "sys": "E",
+   "type": "ac_point",
+   "level": "FF",
+   "room": "FF-BD2",
+   "at": [
+    2.557,
+    14.881
+   ],
+   "z": 2.2
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-STR",
+   "at": [
+    2.0,
+    8.8
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-STR",
+   "at": [
+    3.6,
+    8.8
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-LOB",
+   "at": [
+    5.6,
+    6.8
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-LOB",
+   "at": [
+    5.6,
+    9.2
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "fan",
+   "level": "FF",
+   "room": "FF-LOB",
+   "at": [
+    5.6,
+    8.0
+   ],
+   "z": 2.7
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-LOB",
+   "at": [
+    6.746,
+    10.293
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "FF",
+   "room": "FF-LOB",
+   "at": [
+    6.266,
+    5.715
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-FAM",
+   "at": [
+    7.5,
+    8.5
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-FAM",
+   "at": [
+    8.9,
+    8.5
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-FAM",
+   "at": [
+    10.3,
+    8.5
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "fan",
+   "level": "FF",
+   "room": "FF-FAM",
+   "at": [
+    8.9,
+    8.5
+   ],
+   "z": 2.7
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-FAM",
+   "at": [
+    8.806,
+    6.72
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-FAM",
+   "at": [
+    10.88,
+    8.406
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-FAM",
+   "at": [
+    8.994,
+    10.28
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-FAM",
+   "at": [
+    6.92,
+    8.594
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s16",
+   "level": "FF",
+   "room": "FF-FAM",
+   "at": [
+    9.181,
+    6.719
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "FF",
+   "room": "FF-FAM",
+   "at": [
+    10.277,
+    6.695
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-LAU",
+   "at": [
+    1.8,
+    6.4
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-LAU",
+   "at": [
+    2.328,
+    7.104
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s16",
+   "level": "FF",
+   "room": "FF-LAU",
+   "at": [
+    1.646,
+    5.717
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "s16",
+   "level": "FF",
+   "room": "FF-LAU",
+   "at": [
+    1.954,
+    7.083
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "FF",
+   "room": "FF-LAU",
+   "at": [
+    2.273,
+    5.699
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "P",
+   "type": "washing_machine",
+   "level": "FF",
+   "room": "FF-LAU",
+   "at": [
+    1.725,
+    5.897
+   ],
+   "z": 0.4
+  },
+  {
+   "sys": "P",
+   "type": "tap",
+   "level": "FF",
+   "room": "FF-LAU",
+   "at": [
+    2.037,
+    5.874
+   ],
+   "z": 0.4
+  },
+  {
+   "sys": "P",
+   "type": "stack",
+   "level": "FF",
+   "room": "FF-LAU",
+   "at": [
+    1.5,
+    5.4
+   ],
+   "z": 0.0,
+   "kind": "waste"
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-T2",
+   "at": [
+    3.4,
+    6.4
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-T2",
+   "at": [
+    4.306,
+    7.125
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "FF",
+   "room": "FF-T2",
+   "at": [
+    4.298,
+    6.961
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "H",
+   "type": "exhaust",
+   "level": "FF",
+   "room": "FF-T2",
+   "at": [
+    3.94,
+    5.68
+   ],
+   "z": 2.3
+  },
+  {
+   "sys": "E",
+   "type": "geyser",
+   "level": "FF",
+   "room": "FF-T2",
+   "at": [
+    2.779,
+    5.69
+   ],
+   "z": 2.1
+  },
+  {
+   "sys": "P",
+   "type": "wc",
+   "level": "FF",
+   "room": "FF-T2",
+   "at": [
+    3.016,
+    5.846
+   ],
+   "z": 0.4
+  },
+  {
+   "sys": "P",
+   "type": "basin",
+   "level": "FF",
+   "room": "FF-T2",
+   "at": [
+    3.33,
+    5.897
+   ],
+   "z": 0.4
+  },
+  {
+   "sys": "P",
+   "type": "shower",
+   "level": "FF",
+   "room": "FF-T2",
+   "at": [
+    3.618,
+    5.877
+   ],
+   "z": 0.4
+  },
+  {
+   "sys": "P",
+   "type": "floor_trap",
+   "level": "FF",
+   "room": "FF-T2",
+   "at": [
+    3.4,
+    6.4
+   ],
+   "z": 0.0
+  },
+  {
+   "sys": "P",
+   "type": "stack",
+   "level": "FF",
+   "room": "FF-T2",
+   "at": [
+    2.9,
+    5.4
+   ],
+   "z": 0.0,
+   "kind": "soil"
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-TER",
+   "at": [
+    3.65,
+    3.0
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-TER",
+   "at": [
+    8.55,
+    3.0
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-TER",
+   "at": [
+    3.65,
+    5.4
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "light",
+   "level": "FF",
+   "room": "FF-TER",
+   "at": [
+    8.55,
+    5.4
+   ],
+   "z": 2.9
+  },
+  {
+   "sys": "E",
+   "type": "s6",
+   "level": "FF",
+   "room": "FF-TER",
+   "at": [
+    10.896,
+    6.54
+   ],
+   "z": 0.3
+  },
+  {
+   "sys": "E",
+   "type": "switchboard",
+   "level": "FF",
+   "room": "FF-TER",
+   "at": [
+    10.25,
+    6.533
+   ],
+   "z": 1.2
+  },
+  {
+   "sys": "E",
+   "type": "db",
+   "level": "GF",
+   "room": "GF-LIV",
+   "at": [
+    7.31,
+    10.497
+   ],
+   "z": 1.5,
+   "label": "MDB"
+  },
+  {
+   "sys": "E",
+   "type": "db",
+   "level": "FF",
+   "room": "FF-PAS",
+   "at": [
+    4.683,
+    10.461
+   ],
+   "z": 1.5,
+   "label": "SDB-FF"
+  },
+  {
+   "sys": "E",
+   "type": "ev",
+   "level": "GF",
+   "room": "GF-POR",
+   "at": [
+    1.646,
+    10.506
+   ],
+   "z": 1.0
+  },
+  {
+   "sys": "P",
+   "type": "oht",
+   "level": "FF",
+   "room": null,
+   "at": [
+    5.6,
+    13.9
+   ],
+   "z": 4.15,
+   "litres": 1000
+  }
+ ],
+ "status": {
+  "released": false,
+  "fail": 0,
+  "review": 2
+ },
+ "model": "./model_hd.glb"
+}

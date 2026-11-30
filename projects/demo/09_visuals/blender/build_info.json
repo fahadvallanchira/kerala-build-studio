@@ -1,0 +1,12 @@
+{
+ "objects": 1071,
+ "meshes": 1027,
+ "materials": 51,
+ "renders": 1,
+ "blend": "projects/demo/09_visuals/blender/demo.blend",
+ "model_hd": "projects/demo/10_vr/model_hd.glb",
+ "roof": "flat",
+ "blender": "5.3.0",
+ "engine": "CYCLES",
+ "quality": "preview"
+}

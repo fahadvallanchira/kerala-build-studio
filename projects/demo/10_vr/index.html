@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Walkthrough</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#cfe3f1;font-family:system-ui,Arial,sans-serif;touch-action:none}
+  canvas{display:block}
+  #hud{position:fixed;left:12px;top:10px;color:#10151f;background:rgba(255,255,255,.86);padding:8px 12px;border-radius:10px;max-width:70vw;font-size:13px;line-height:1.35}
+  #hud b{font-size:15px}
+  #status{display:inline-block;margin-top:4px;padding:2px 8px;border-radius:99px;font-weight:700;font-size:11px;letter-spacing:.04em}
+  .preview{background:#b00020;color:#fff}.approved{background:#136f3a;color:#fff}
+  #bar{position:fixed;left:0;right:0;bottom:64px;display:flex;gap:6px;justify-content:center;flex-wrap:wrap;padding:0 8px}
+  #bar button{border:0;border-radius:99px;padding:9px 13px;font-size:13px;font-weight:600;background:rgba(16,21,31,.82);color:#fff}
+  #bar button.on{background:#5b46e0}
+  #help{position:fixed;right:12px;top:10px;color:#10151f;background:rgba(255,255,255,.8);padding:6px 10px;border-radius:10px;font-size:11px;max-width:210px}
+  @media (max-width:700px){#help{display:none}}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+</head>
+<body>
+<div id="hud"><b id="title">Loading...</b><br><span id="where"></span><br><span id="status" class="preview">PREVIEW</span></div>
+<div id="help">Desktop: click to look, WASD to walk, Shift to run.<br>Phone: left half drag = walk, right half drag = look.<br>Headset: trigger = teleport, left stick = walk, right stick = turn.</div>
+<div id="bar">
+  <button id="bDoll">Dollhouse</button>
+  <button id="bDown">Floor -</button>
+  <button id="bUp">Floor +</button>
+  <button id="bE">Electrical</button>
+  <button id="bP">Plumbing</button>
+  <button id="bH">HVAC</button>
+  <button id="bF">Furniture</button>
+</div>
+<script type="module" src="./viewer.js"></script>
+</body>
+</html>

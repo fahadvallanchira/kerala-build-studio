@@ -1,0 +1,30 @@
+{
+  "style": "contemporary tropical",
+  "exterior": {
+    "roof": "flat",
+    "roof_overhang": 0.45,
+    "wall_color": [0.90, 0.88, 0.83],
+    "accent_color": [0.36, 0.25, 0.17],
+    "sunshades": true,
+    "sunshade_projection": 0.45,
+    "palms": 3,
+    "time": "morning"
+  },
+  "palette": {
+    "wall_int": [0.93, 0.91, 0.87],
+    "ceiling": [0.96, 0.96, 0.95],
+    "floor_tile": [0.80, 0.77, 0.71],
+    "floor_wood": [0.50, 0.34, 0.21],
+    "wet_tile": [0.55, 0.62, 0.66],
+    "joinery": [0.42, 0.28, 0.17],
+    "joinery_dark": [0.17, 0.12, 0.09],
+    "fabric": [0.86, 0.84, 0.79],
+    "fabric_accent": [0.22, 0.33, 0.38],
+    "stone": [0.10, 0.10, 0.11],
+    "metal": [0.55, 0.55, 0.57]
+  },
+  "rooms": {},
+  "render": {
+    "interior_types": ["living", "dining", "kitchen", "master_bedroom", "bedroom", "family", "office"]
+  }
+}

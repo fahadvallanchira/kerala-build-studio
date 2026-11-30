@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+projects/*/09_visuals/drawings_png/
+.DS_Store
+*.blend1
+.venv/
+# personal reference notes, not for the public repo
+knowledge/instagram_saved_collection.md

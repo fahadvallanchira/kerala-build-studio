@@ -1,0 +1,881 @@
+{
+ "schema": "kbs-plan/1",
+ "project": {
+  "name": "Sample Villa - Kakkanad",
+  "client": "Sample client",
+  "occupancy": "A1",
+  "dwelling_units": 1,
+  "occupants": 5,
+  "location": {
+   "lsg_type": "municipality",
+   "lsg_name": "Thrikkakara Municipality",
+   "district": "Ernakulam",
+   "village": "",
+   "survey_no": ""
+  },
+  "budget_inr": {
+   "construction": 6500000,
+   "interior": 1500000
+  }
+ },
+ "site": {
+  "plot": [
+   [
+    0,
+    0
+   ],
+   [
+    12.2,
+    0
+   ],
+   [
+    12.2,
+    18.3
+   ],
+   [
+    0,
+    18.3
+   ]
+  ],
+  "edges": [
+   {
+    "i": 0,
+    "kind": "rear"
+   },
+   {
+    "i": 1,
+    "kind": "side"
+   },
+   {
+    "i": 2,
+    "kind": "front",
+    "road": {
+     "name": "Municipal road",
+     "width": 6.0,
+     "class": "unnotified"
+    }
+   },
+   {
+    "i": 3,
+    "kind": "side"
+   }
+  ],
+  "flags": {
+   "crz": false,
+   "paddy_wetland": false,
+   "airport_km": 26,
+   "railway_m": 900,
+   "monument_m": null,
+   "overhead_line_kv": null,
+   "eco_sensitive": false,
+   "slope_deg": 2
+  },
+  "features": [
+   {
+    "type": "gate",
+    "at": [
+     2.8,
+     18.3
+    ]
+   },
+   {
+    "type": "septic_tank",
+    "at": [
+     3.2,
+     16.8
+    ],
+    "size": [
+     2.0,
+     0.9
+    ]
+   },
+   {
+    "type": "soak_pit",
+    "at": [
+     1.4,
+     16.8
+    ]
+   },
+   {
+    "type": "well",
+    "at": [
+     10.9,
+     16.9
+    ]
+   }
+  ],
+  "parking": {
+   "cars": 1
+  },
+  "paved_area": 38,
+  "rwh_tank_litres": 0,
+  "solar_kw": 0
+ },
+ "levels": [
+  {
+   "id": "GF",
+   "name": "Ground Floor",
+   "elevation": 0.45,
+   "height": 3.15
+  },
+  {
+   "id": "FF",
+   "name": "First Floor",
+   "elevation": 3.6,
+   "height": 3.15
+  }
+ ],
+ "rooms": [
+  {
+   "id": "GF-POR",
+   "name": "Car Porch",
+   "type": "porch",
+   "level": "GF",
+   "rect": [
+    1.2,
+    10.4,
+    3.2,
+    4.6
+   ]
+  },
+  {
+   "id": "GF-SIT",
+   "name": "Sit-out",
+   "type": "sitout",
+   "level": "GF",
+   "rect": [
+    4.4,
+    12.8,
+    2.4,
+    2.2
+   ]
+  },
+  {
+   "id": "GF-LIV",
+   "name": "Living",
+   "type": "living",
+   "level": "GF",
+   "rect": [
+    6.8,
+    10.4,
+    4.2,
+    4.6
+   ]
+  },
+  {
+   "id": "GF-OFF",
+   "name": "Home Office",
+   "type": "office",
+   "level": "GF",
+   "rect": [
+    4.4,
+    10.4,
+    2.4,
+    2.4
+   ]
+  },
+  {
+   "id": "GF-HAL",
+   "name": "Hall",
+   "type": "hall",
+   "level": "GF",
+   "rect": [
+    4.4,
+    5.6,
+    2.4,
+    4.8
+   ]
+  },
+  {
+   "id": "GF-STR",
+   "name": "Stair",
+   "type": "stair",
+   "level": "GF",
+   "rect": [
+    1.2,
+    7.2,
+    3.2,
+    3.2
+   ]
+  },
+  {
+   "id": "GF-DIN",
+   "name": "Dining",
+   "type": "dining",
+   "level": "GF",
+   "rect": [
+    6.8,
+    6.6,
+    4.2,
+    3.8
+   ]
+  },
+  {
+   "id": "GF-KIT",
+   "name": "Kitchen",
+   "type": "kitchen",
+   "level": "GF",
+   "rect": [
+    6.8,
+    3.4,
+    4.2,
+    3.2
+   ]
+  },
+  {
+   "id": "GF-WRK",
+   "name": "Work Area",
+   "type": "work_area",
+   "level": "GF",
+   "rect": [
+    6.8,
+    1.8,
+    4.2,
+    1.6
+   ]
+  },
+  {
+   "id": "GF-BD3",
+   "name": "Bedroom 3",
+   "type": "bedroom",
+   "level": "GF",
+   "rect": [
+    1.2,
+    1.8,
+    3.2,
+    3.8
+   ]
+  },
+  {
+   "id": "GF-T3",
+   "name": "Bed 3 Bath",
+   "type": "toilet",
+   "level": "GF",
+   "rect": [
+    1.2,
+    5.6,
+    2.0,
+    1.6
+   ]
+  },
+  {
+   "id": "GF-POO",
+   "name": "Pooja",
+   "type": "pooja",
+   "level": "GF",
+   "rect": [
+    3.2,
+    5.6,
+    1.2,
+    1.6
+   ]
+  },
+  {
+   "id": "GF-PAS",
+   "name": "Passage",
+   "type": "lobby",
+   "level": "GF",
+   "rect": [
+    4.4,
+    3.8,
+    2.4,
+    1.8
+   ]
+  },
+  {
+   "id": "GF-T1",
+   "name": "Common Bath",
+   "type": "toilet",
+   "level": "GF",
+   "rect": [
+    4.4,
+    1.8,
+    2.4,
+    2.0
+   ]
+  },
+  {
+   "id": "FF-MBR",
+   "name": "Master Bedroom",
+   "type": "master_bedroom",
+   "level": "FF",
+   "rect": [
+    6.8,
+    10.4,
+    4.2,
+    4.6
+   ]
+  },
+  {
+   "id": "FF-MT",
+   "name": "Master Bath",
+   "type": "toilet",
+   "level": "FF",
+   "rect": [
+    4.4,
+    12.8,
+    2.4,
+    2.2
+   ]
+  },
+  {
+   "id": "FF-DRS",
+   "name": "Dressing",
+   "type": "dressing",
+   "level": "FF",
+   "rect": [
+    4.4,
+    11.6,
+    2.4,
+    1.2
+   ]
+  },
+  {
+   "id": "FF-PAS",
+   "name": "Passage",
+   "type": "lobby",
+   "level": "FF",
+   "rect": [
+    4.4,
+    10.4,
+    2.4,
+    1.2
+   ]
+  },
+  {
+   "id": "FF-BD2",
+   "name": "Bedroom 2",
+   "type": "bedroom",
+   "level": "FF",
+   "rect": [
+    1.2,
+    10.4,
+    3.2,
+    4.6
+   ]
+  },
+  {
+   "id": "FF-STR",
+   "name": "Stair",
+   "type": "stair",
+   "level": "FF",
+   "rect": [
+    1.2,
+    7.2,
+    3.2,
+    3.2
+   ]
+  },
+  {
+   "id": "FF-LOB",
+   "name": "Lobby",
+   "type": "lobby",
+   "level": "FF",
+   "rect": [
+    4.4,
+    5.6,
+    2.4,
+    4.8
+   ]
+  },
+  {
+   "id": "FF-FAM",
+   "name": "Family Lounge",
+   "type": "family",
+   "level": "FF",
+   "rect": [
+    6.8,
+    6.6,
+    4.2,
+    3.8
+   ]
+  },
+  {
+   "id": "FF-LAU",
+   "name": "Laundry",
+   "type": "laundry",
+   "level": "FF",
+   "rect": [
+    1.2,
+    5.6,
+    1.2,
+    1.6
+   ]
+  },
+  {
+   "id": "FF-T2",
+   "name": "Common Bath",
+   "type": "toilet",
+   "level": "FF",
+   "rect": [
+    2.4,
+    5.6,
+    2.0,
+    1.6
+   ]
+  },
+  {
+   "id": "FF-TER",
+   "name": "Open Terrace",
+   "type": "terrace",
+   "level": "FF",
+   "polygon": [
+    [
+     1.2,
+     1.8
+    ],
+    [
+     11.0,
+     1.8
+    ],
+    [
+     11.0,
+     6.6
+    ],
+    [
+     6.8,
+     6.6
+    ],
+    [
+     6.8,
+     5.6
+    ],
+    [
+     1.2,
+     5.6
+    ]
+   ]
+  }
+ ],
+ "openings": [
+  {
+   "type": "door",
+   "level": "GF",
+   "at": [
+    6.8,
+    13.9
+   ],
+   "width": 1.1,
+   "tag": "MD"
+  },
+  {
+   "type": "opening",
+   "level": "GF",
+   "at": [
+    8.9,
+    10.4
+   ],
+   "width": 2.4,
+   "height": 2.4
+  },
+  {
+   "type": "door",
+   "level": "GF",
+   "at": [
+    5.6,
+    10.4
+   ],
+   "width": 0.9
+  },
+  {
+   "type": "opening",
+   "level": "GF",
+   "at": [
+    6.8,
+    8.6
+   ],
+   "width": 1.8,
+   "height": 2.4
+  },
+  {
+   "type": "opening",
+   "level": "GF",
+   "at": [
+    4.4,
+    7.8
+   ],
+   "width": 1.0,
+   "height": 2.4
+  },
+  {
+   "type": "door",
+   "level": "GF",
+   "at": [
+    8.9,
+    6.6
+   ],
+   "width": 1.0
+  },
+  {
+   "type": "door",
+   "level": "GF",
+   "at": [
+    10.0,
+    3.4
+   ],
+   "width": 0.9
+  },
+  {
+   "type": "door",
+   "level": "GF",
+   "at": [
+    11.0,
+    2.6
+   ],
+   "width": 0.9
+  },
+  {
+   "type": "door",
+   "level": "GF",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "width": 0.8
+  },
+  {
+   "type": "opening",
+   "level": "GF",
+   "at": [
+    5.6,
+    5.6
+   ],
+   "width": 1.2,
+   "height": 2.4
+  },
+  {
+   "type": "door",
+   "level": "GF",
+   "at": [
+    4.4,
+    4.7
+   ],
+   "width": 0.9
+  },
+  {
+   "type": "door",
+   "level": "GF",
+   "at": [
+    5.6,
+    3.8
+   ],
+   "width": 0.75
+  },
+  {
+   "type": "door",
+   "level": "GF",
+   "at": [
+    2.2,
+    5.6
+   ],
+   "width": 0.75
+  },
+  {
+   "type": "window",
+   "level": "GF",
+   "at": [
+    8.9,
+    15.0
+   ],
+   "width": 1.8
+  },
+  {
+   "type": "window",
+   "level": "GF",
+   "at": [
+    11.0,
+    12.7
+   ],
+   "width": 1.5
+  },
+  {
+   "type": "window",
+   "level": "GF",
+   "at": [
+    11.0,
+    8.5
+   ],
+   "width": 1.5
+  },
+  {
+   "type": "window",
+   "level": "GF",
+   "at": [
+    11.0,
+    5.0
+   ],
+   "width": 1.2,
+   "sill": 1.05,
+   "height": 1.2
+  },
+  {
+   "type": "window",
+   "level": "GF",
+   "at": [
+    8.9,
+    1.8
+   ],
+   "width": 1.0
+  },
+  {
+   "type": "window",
+   "level": "GF",
+   "at": [
+    2.8,
+    1.8
+   ],
+   "width": 1.5
+  },
+  {
+   "type": "window",
+   "level": "GF",
+   "at": [
+    1.2,
+    3.7
+   ],
+   "width": 1.2
+  },
+  {
+   "type": "ventilator",
+   "level": "GF",
+   "at": [
+    1.2,
+    6.4
+   ],
+   "width": 0.6,
+   "sill": 1.8,
+   "height": 0.6
+  },
+  {
+   "type": "ventilator",
+   "level": "GF",
+   "at": [
+    5.6,
+    1.8
+   ],
+   "width": 0.6,
+   "sill": 1.8,
+   "height": 0.6
+  },
+  {
+   "type": "window",
+   "level": "GF",
+   "at": [
+    4.4,
+    11.6
+   ],
+   "width": 1.0
+  },
+  {
+   "type": "window",
+   "level": "GF",
+   "at": [
+    1.2,
+    8.8
+   ],
+   "width": 1.0
+  },
+  {
+   "type": "door",
+   "level": "FF",
+   "at": [
+    6.8,
+    11.0
+   ],
+   "width": 0.9
+  },
+  {
+   "type": "door",
+   "level": "FF",
+   "at": [
+    4.4,
+    11.0
+   ],
+   "width": 0.9
+  },
+  {
+   "type": "opening",
+   "level": "FF",
+   "at": [
+    5.6,
+    10.4
+   ],
+   "width": 1.2,
+   "height": 2.4
+  },
+  {
+   "type": "door",
+   "level": "FF",
+   "at": [
+    6.8,
+    12.2
+   ],
+   "width": 0.75
+  },
+  {
+   "type": "door",
+   "level": "FF",
+   "at": [
+    5.6,
+    12.8
+   ],
+   "width": 0.75
+  },
+  {
+   "type": "opening",
+   "level": "FF",
+   "at": [
+    6.8,
+    8.4
+   ],
+   "width": 1.8,
+   "height": 2.4
+  },
+  {
+   "type": "opening",
+   "level": "FF",
+   "at": [
+    4.4,
+    7.8
+   ],
+   "width": 1.0,
+   "height": 2.4
+  },
+  {
+   "type": "door",
+   "level": "FF",
+   "at": [
+    8.9,
+    6.6
+   ],
+   "width": 2.4,
+   "height": 2.4
+  },
+  {
+   "type": "door",
+   "level": "FF",
+   "at": [
+    5.6,
+    5.6
+   ],
+   "width": 0.9
+  },
+  {
+   "type": "door",
+   "level": "FF",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "width": 0.75
+  },
+  {
+   "type": "door",
+   "level": "FF",
+   "at": [
+    1.8,
+    5.6
+   ],
+   "width": 0.75
+  },
+  {
+   "type": "window",
+   "level": "FF",
+   "at": [
+    8.9,
+    15.0
+   ],
+   "width": 1.8
+  },
+  {
+   "type": "window",
+   "level": "FF",
+   "at": [
+    11.0,
+    12.7
+   ],
+   "width": 1.5
+  },
+  {
+   "type": "ventilator",
+   "level": "FF",
+   "at": [
+    5.6,
+    15.0
+   ],
+   "width": 0.6,
+   "sill": 1.8,
+   "height": 0.6
+  },
+  {
+   "type": "window",
+   "level": "FF",
+   "at": [
+    2.8,
+    15.0
+   ],
+   "width": 1.5
+  },
+  {
+   "type": "window",
+   "level": "FF",
+   "at": [
+    1.2,
+    12.7
+   ],
+   "width": 1.2
+  },
+  {
+   "type": "window",
+   "level": "FF",
+   "at": [
+    11.0,
+    8.5
+   ],
+   "width": 1.5
+  },
+  {
+   "type": "ventilator",
+   "level": "FF",
+   "at": [
+    3.4,
+    5.6
+   ],
+   "width": 0.6,
+   "sill": 1.8,
+   "height": 0.6
+  },
+  {
+   "type": "window",
+   "level": "FF",
+   "at": [
+    1.2,
+    8.8
+   ],
+   "width": 1.0
+  }
+ ],
+ "stairs": [
+  {
+   "level": "GF",
+   "rect": [
+    1.2,
+    7.2,
+    3.2,
+    3.2
+   ]
+  }
+ ],
+ "roof": {
+  "type": "flat",
+  "parapet": 1.2
+ },
+ "services": {
+  "ac_rooms": [
+   "FF-MBR",
+   "FF-BD2",
+   "GF-BD3",
+   "GF-OFF"
+  ]
+ }
+}

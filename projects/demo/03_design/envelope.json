@@ -1,0 +1,94 @@
+{
+ "ruleset": "KMBR-2019",
+ "as_amended_to": "2025-10-29",
+ "occupancy": "A1",
+ "plot_area": 223.26,
+ "plot_cents": 5.52,
+ "small_plot": false,
+ "yard_row": "A1_A2_any__F_upto_200",
+ "yards_required": [
+  {
+   "i": 0,
+   "kind": "rear",
+   "min_req": 1.0,
+   "avg_req": 1.5,
+   "road_setback": null,
+   "road": null,
+   "length": 12.2
+  },
+  {
+   "i": 1,
+   "kind": "side",
+   "min_req": 1.0,
+   "avg_req": 1.0,
+   "road_setback": null,
+   "road": null,
+   "length": 18.3
+  },
+  {
+   "i": 2,
+   "kind": "front",
+   "min_req": 3.0,
+   "avg_req": 3.0,
+   "road_setback": 3.0,
+   "road": {
+    "name": "Municipal road",
+    "width": 6.0,
+    "class": "unnotified"
+   },
+   "length": 12.2
+  },
+  {
+   "i": 3,
+   "kind": "side",
+   "min_req": 1.0,
+   "avg_req": 1.0,
+   "road_setback": null,
+   "road": null,
+   "length": 18.3
+  }
+ ],
+ "envelope_avg": [
+  [
+   1.0,
+   1.5
+  ],
+  [
+   1.0,
+   15.3
+  ],
+  [
+   11.2,
+   15.3
+  ],
+  [
+   11.2,
+   1.5
+  ]
+ ],
+ "envelope_avg_area": 140.76,
+ "envelope_min_area": 145.86,
+ "max_coverage_pct": 65,
+ "max_coverage_area": 145.12,
+ "max_ground_floor_area": 140.76,
+ "fsi_base": 3.0,
+ "fsi_with_fee": 4.0,
+ "max_floor_area_base_fsi": 669.78,
+ "height_cap_rule24": 18.0,
+ "height_exempt": {
+  "occupancy": "A1",
+  "max_units": 2,
+  "max_height": 8.0
+ },
+ "self_certified_limit": {
+  "max_built_up": 300,
+  "max_storeys": 2
+ },
+ "practical_two_storey_built_up": 281.5,
+ "notes": [
+  "Design inside the dashed envelope; the average yard may be met with a stepped face, the minimum may not be crossed anywhere.",
+  "One side or rear yard may reduce by up to 0.5 m only where that wall has no opening (Rule 26).",
+  "At least 50 % of open space must stay unpaved / permeable (Rule 26).",
+  "Low-risk (self-certified) route is available only inside the limit shown; exceeding it means a regular permit."
+ ]
+}

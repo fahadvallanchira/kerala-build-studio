@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kerala Build Studio</title>
+<style>
+:root{--bg:#f5f3ee;--card:#fff;--ink:#17202a;--mute:#5d6875;--line:#dcd8cf;--acc:#0f6e56;--acc2:#e3f3ed;--gate:#8a5a00;--gate2:#fbf0d9;--bad:#b3261e;--bad2:#fbe9e7;--ok:#136f3a;--r:12px}
+@media (prefers-color-scheme:dark){:root{--bg:#14171a;--card:#1d2226;--ink:#eceff1;--mute:#9aa5b1;--line:#333b42;--acc:#58c7a4;--acc2:#16332b;--gate:#f1c46b;--gate2:#3a2f14;--bad:#ff8a80;--bad2:#3b1f1d;--ok:#7bd69b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header h1{font-size:17px;margin:0;font-weight:650;letter-spacing:-.01em;flex:1 1 auto}
+select,input,textarea,button{font:inherit;color:inherit}
+select,input,textarea{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;width:100%}
+textarea{min-height:70px;resize:vertical}
+button{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:8px 13px;cursor:pointer;font-weight:600}
+button.primary{background:var(--acc);border-color:var(--acc);color:#fff}
+@media (prefers-color-scheme:dark){button.primary{color:#0b1512}}
+button:disabled{opacity:.5;cursor:wait}
+main{max-width:1180px;margin:0 auto;padding:14px 16px 60px;display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:900px){main{grid-template-columns:270px 1fr}.kpis{grid-column:1/-1}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:10px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:10px 12px}
+.kpi b{display:block;font-size:19px;letter-spacing:-.01em}.kpi span{color:var(--mute);font-size:12.5px}
+.kpi.bad b{color:var(--bad)}.kpi.ok b{color:var(--ok)}
+.rail{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+@media (min-width:900px){.rail{flex-direction:column;overflow:visible}}
+.st{flex:0 0 auto;display:flex;gap:10px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 11px;cursor:pointer;text-align:left;font-weight:500;min-width:150px}
+.st .n{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12.5px;font-weight:700;background:var(--line);flex:0 0 auto}
+.st.done .n{background:var(--acc);color:#fff}.st.cur{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc2)}.st.cur .n{background:var(--acc);color:#fff}
+.st.sel{background:var(--acc2)}
+.st small{display:block;color:var(--mute);font-size:11.5px;font-weight:400}
+.st .g{margin-left:auto;font-size:11px;font-weight:700;color:var(--gate);background:var(--gate2);border-radius:99px;padding:1px 7px}
+.st .g.on{color:#fff;background:var(--ok)}
+h2{font-size:20px;margin:0 0 2px;letter-spacing:-.01em}h3{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:18px 0 8px}
+.what{color:var(--mute);margin:0 0 10px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:2px 9px;color:var(--mute)}
+.ask{display:flex;gap:8px;align-items:center;background:var(--acc2);border-radius:10px;padding:9px 11px;margin-top:10px}
+.ask code{flex:1;font:13.5px ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+pre.log{background:#10151a;color:#d6e2ea;border-radius:10px;padding:10px 12px;font:12.5px/1.45 ui-monospace,Menlo,monospace;white-space:pre-wrap;max-height:220px;overflow:auto;margin:10px 0 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mute);font-weight:600;font-size:12px}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{font-size:11px;font-weight:700;border-radius:6px;padding:1px 7px;white-space:nowrap}
+.FAIL{background:var(--bad2);color:var(--bad)}.REVIEW{background:var(--gate2);color:var(--gate)}.PASS{background:var(--acc2);color:var(--acc)}.INFO{background:var(--line);color:var(--mute)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.gal figure{margin:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;cursor:zoom-in}
+.gal img{width:100%;height:130px;object-fit:cover;object-position:top;display:block}.gal figcaption{font-size:11.5px;padding:5px 8px;color:#444;background:#fafafa;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.docs a{display:flex;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;font-size:14px}
+.docs a span{margin-left:auto;font-size:11.5px;color:var(--mute)}.docs a .todo{color:var(--gate);font-weight:700}
+.gate{border:1px solid var(--gate);background:var(--gate2);border-radius:var(--r);padding:12px 14px;margin-top:14px}
+.gate.signed{border-color:var(--ok);background:var(--acc2)}
+.grid2{display:grid;gap:8px;grid-template-columns:1fr 1fr}
+#lb{position:fixed;inset:0;background:rgba(10,12,14,.9);display:none;z-index:20;overflow:auto;padding:18px;cursor:zoom-out}
+#lb img{max-width:100%;background:#fff;border-radius:8px;display:block;margin:0 auto}
+#lb pre{background:#fff;color:#111;border-radius:8px;padding:16px;max-width:900px;margin:0 auto;white-space:pre-wrap;font:13px/1.5 ui-monospace,Menlo,monospace;cursor:auto}
+.muted{color:var(--mute);font-size:13px}.err{color:var(--bad);font-size:13px;margin-top:6px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Kerala Build Studio</h1>
+  <div style="min-width:170px;flex:0 1 240px"><select id="proj" aria-label="Project"></select></div>
+  <button id="newBtn">New project</button>
+</header>
+<main>
+  <section class="kpis" id="kpis"></section>
+  <nav class="rail" id="rail" aria-label="Stages"></nav>
+  <section class="card" id="panel"><p class="muted">Loading...</p></section>
+</main>
+<div id="lb" onclick="this.style.display='none'"></div>
+<script>
+const $ = (s) => document.querySelector(s), E = (t, a = {}, h = '') => { const e = document.createElement(t); Object.assign(e, a); if (h) e.innerHTML = h; return e; };
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const inr = (n) => n == null ? '-' : 'Rs ' + Math.round(n).toLocaleString('en-IN');
+const api = (p, body) => fetch(p, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : undefined).then((r) => r.json());
+let STAGES = [], P = null, sel = 0, log = '';
+
+async function boot() {
+  STAGES = await api('/api/stages');
+  const list = await api('/api/projects');
+  const ps = $('#proj');
+  ps.innerHTML = list.map((n) => `<option>${esc(n)}</option>`).join('') || '<option value="">no projects yet</option>';
+  const want = new URLSearchParams(location.search).get('p');
+  if (want && list.includes(want)) ps.value = want;
+  ps.onchange = () => load(ps.value, true);
+  $('#newBtn').onclick = newProject;
+  if (ps.value) load(ps.value, true); else $('#panel').innerHTML = '<h2>No project yet</h2><p class="what">Create one with "New project". Tick "sample" to start from the worked example house.</p>';
+}
+async function load(name, jump) {
+  P = await api('/api/project/' + encodeURIComponent(name));
+  if (jump) sel = P.stage.current;
+  history.replaceState(null, '', '?p=' + encodeURIComponent(name));
+  render();
+}
+function render() { kpis(); rail(); panel(); }
+function kpis() {
+  const a = P.areas, c = P.compliance.summary, e = P.estimate, l = P.landscape, k = [];
+  k.push(['Stage', `${P.stage.current} · ${STAGES[P.stage.current].title}`, `round ${P.stage.iterations[P.stage.current] || 0}`]);
+  if (a) k.push(['Built-up', `${a.built_up_sqft.toLocaleString('en-IN')} sq ft`, `${a.built_up} sq m · ${a.coverage_pct}% coverage`]);
+  if (c) k.push(['KMBR pre-check', `${c.FAIL} fail · ${c.REVIEW} review`, `${c.PASS} pass`, c.FAIL ? 'bad' : 'ok']);
+  if (e) { const b = e.budget_check && e.budget_check.construction; k.push(['Cost', inr(e.grand_total), b ? (b.over > 0 ? 'over budget by ' + inr(b.over) : 'within budget') : `${inr(e.rate_per_sqft_building)}/sq ft`, b && b.over > 0 ? 'bad' : '']); }
+  if (l) k.push(['Landscape', `${l.green_cover_pct_of_plot}% green`, `${l.permeable_pct}% permeable open space`]);
+  k.push(['Documents', `${P.docs.done} / ${P.docs.total}`, 'complete']);
+  $('#kpis').innerHTML = k.map(([t, v, s, cls]) => `<div class="kpi ${cls || ''}"><span>${esc(t)}</span><b>${esc(v)}</b><span>${esc(s)}</span></div>`).join('');
+}
+function rail() {
+  const r = $('#rail'); r.innerHTML = '';
+  STAGES.forEach((s) => {
+    const cur = P.stage.current, g = s.gate && P.gates[s.gate];
+    const b = E('button', { className: `st ${s.id < cur ? 'done' : ''} ${s.id === cur ? 'cur' : ''} ${s.id === sel ? 'sel' : ''}` },
+      `<span class="n">${s.id < cur ? '✓' : s.id}</span><span>${esc(s.title)}<small>${s.id === cur ? 'current · round ' + (P.stage.iterations[s.id] || 0) : s.id < cur ? 'done' : 'not started'}</small></span>${s.gate ? `<span class="g ${g && g.approved ? 'on' : ''}">${s.gate}</span>` : ''}`);
+    b.onclick = () => { sel = s.id; log = ''; render(); };
+    r.appendChild(b);
+  });
+}
+function match(f, s) { return s.show.some((p) => f.path.startsWith(p)); }
+function panel() {
+  const s = STAGES[sel], el = $('#panel'), isCur = sel === P.stage.current;
+  const files = P.files.filter((f) => match(f, s));
+  const imgs = files.filter((f) => f.kind === 'svg' || f.kind === 'png');
+  const docs = files.filter((f) => ['md', 'xlsx', 'dxf'].includes(f.kind) || (f.kind === 'json' && !/walls|mep\.json|estimate\.json|structure\.json|kmbr_report\.json|landscape\.json|furniture/.test(f.path)));
+  const cmd = s.claude.replace(/\{name\}/g, P.name);
+  let h = `<h2>${s.id} · ${esc(s.title)}</h2><p class="what">${esc(s.what)}</p><div class="chips">${s.roles.map((r) => `<span class="chip">${esc(r)}</span>`).join('')}</div>
+  <div class="ask"><code id="cmd">${esc(cmd)}</code><button id="copy">Copy</button></div>
+  <p class="muted" style="margin:6px 0 0">Paste this into Claude Code for the design and review work. The buttons below only run the calculations and drawings.</p>
+  <div class="row">${s.run.length ? `<button class="primary" id="run">Run this stage's scripts</button>` : ''}${P.has_plan ? `<button id="runAll">Refresh everything</button>` : ''}${sel >= 6 && P.has_plan ? `<button id="bl">Render in Blender (preview)</button>` : ''}${P.has_vr ? `<a href="/files/${encodeURIComponent(P.name)}/10_vr/index.html" target="_blank"><button>Open walkthrough</button></a>` : ''}</div>
+  ${log ? `<pre class="log">${esc(log)}</pre>` : ''}`;
+  h += data(s);
+  if (imgs.length) h += `<h3>Drawings and images (${imgs.length})</h3><div class="gal">${imgs.map((f) => `<figure data-src="/files/${encodeURIComponent(P.name)}/${f.path}"><img loading="lazy" src="/files/${encodeURIComponent(P.name)}/${f.path}" alt="${esc(f.path)}"><figcaption>${esc(f.path.split('/').pop().replace(/\.(svg|png)$/, '').replace(/_/g, ' '))}</figcaption></figure>`).join('')}</div>`;
+  if (docs.length) h += `<h3>Documents</h3><div class="docs">${docs.map((f) => `<a href="/files/${encodeURIComponent(P.name)}/${f.path}" data-md="${f.kind === 'md' ? 1 : ''}">${esc(f.path)}<span class="${f.template ? 'todo' : ''}">${f.template ? 'to fill in' : f.kind + ' · ' + f.kb + ' KB'}</span></a>`).join('')}</div>`;
+  if (!imgs.length && !docs.length && !P.has_plan && sel > 1) h += `<p class="muted" style="margin-top:14px">Nothing here yet. This stage needs a plan (stage 2).</p>`;
+  if (s.gate) h += gateCard(s.gate);
+  h += `<h3>Your feedback on this stage</h3>${isCur ? `<textarea id="note" placeholder="What should change? e.g. make the kitchen bigger, move the gate to the east side"></textarea>
+  <div class="row"><button id="iter">Record this round</button><span style="flex:1"></span><input id="by" placeholder="Your name" style="max-width:170px"><button class="primary" id="next">Happy - move to next stage</button></div><p class="muted" style="margin:6px 0 0">A stage only moves on when you say so. Give your changes to Claude in Claude Code, record the round here, repeat until it is right.</p>`
+    : `<p class="muted">${sel < P.stage.current ? 'This stage is closed. You can still ask Claude to revisit it; later outputs regenerate from the plan.' : 'Not reached yet. The current stage is ' + P.stage.current + ' · ' + esc(STAGES[P.stage.current].title) + '.'}</p>`}
+  <div class="err" id="err"></div>`;
+  el.innerHTML = h;
+  $('#copy').onclick = () => { navigator.clipboard?.writeText(cmd); $('#copy').textContent = 'Copied'; };
+  const busy = async (btn, fn) => { const t = btn.textContent; btn.disabled = true; btn.textContent = 'Working...'; try { const r = await fn(); log = r.output || ''; if (!r.ok) setTimeout(() => { $('#err').textContent = (r.output || 'Failed').split('\n').pop(); }); } catch (e) { log = String(e); } btn.disabled = false; btn.textContent = t; await load(P.name); };
+  if ($('#run')) $('#run').onclick = (e) => busy(e.target, () => api('/api/run', { name: P.name, steps: s.run }));
+  if ($('#runAll')) $('#runAll').onclick = (e) => busy(e.target, () => api('/api/run', { name: P.name, steps: ['all'] }));
+  if ($('#bl')) $('#bl').onclick = (e) => busy(e.target, () => api('/api/blender', { name: P.name, quality: 'preview', only: sel === 6 ? 'int_' : '' }));
+  if ($('#iter')) $('#iter').onclick = (e) => busy(e.target, () => api('/api/iterate', { name: P.name, note: $('#note').value }));
+  if ($('#next')) $('#next').onclick = (e) => { if (!$('#by').value.trim()) { $('#err').textContent = 'Enter your name - a stage advances only on a person\'s say-so.'; return; } busy(e.target, async () => { const r = await api('/api/next', { name: P.name, by: $('#by').value }); if (r.ok) sel = Math.min(sel + 1, STAGES.length - 1); return r; }); };
+  if ($('#sign')) $('#sign').onclick = (e) => busy(e.target, () => api('/api/gate', { name: P.name, gate: s.gate, by: $('#gby').value, reg: $('#greg').value, note: $('#gnote').value }));
+  el.querySelectorAll('.gal figure').forEach((f) => f.onclick = () => { $('#lb').innerHTML = `<img src="${f.dataset.src}">`; $('#lb').style.display = 'block'; });
+  el.querySelectorAll('.docs a[data-md="1"]').forEach((a) => a.onclick = async (ev) => { ev.preventDefault(); const t = await fetch(a.href).then((r) => r.text()); $('#lb').innerHTML = `<pre onclick="event.stopPropagation()">${esc(t)}</pre>`; $('#lb').style.display = 'block'; });
+}
+function gateCard(id) {
+  const g = P.gates[id] || {}, d = P.gate_defs.find((x) => x.id === id);
+  if (g.approved) return `<div class="gate signed"><b>${id} · ${esc(d.title)} - signed</b><br><span class="muted">${esc(g.by)} ${esc(g.reg || '')} · ${esc(g.date)} ${g.note ? '· ' + esc(g.note) : ''}</span></div>`;
+  return `<div class="gate"><b>${id} · ${esc(d.title)}</b><br><span class="muted">${esc(d.what)}. Signed by: ${esc(d.who)}.</span>
+  <div class="grid2" style="margin-top:8px"><input id="gby" placeholder="Name of person signing"><input id="greg" placeholder="Registration no. (G3, G5)"></div>
+  <input id="gnote" placeholder="Note (optional)" style="margin-top:8px"><div class="row"><button id="sign">Sign ${id}</button></div></div>`;
+}
+function data(s) {
+  const kv = (rows) => `<table>${rows.filter((r) => r[1] != null).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="num">${esc(v)}</td></tr>`).join('')}</table>`;
+  if (s.id === 1 && P.envelope) { const e = P.envelope; return `<h3>What the plot allows</h3>` + kv([['Plot', e.plot_cents + ' cents'], ['Buildable envelope', e.envelope_avg_area + ' sq m'], ['Largest ground floor', e.max_ground_floor_area + ' sq m'], ['Max coverage', e.max_coverage_pct + ' %'], ['FSI without fee', e.fsi_base], ['Height cap', e.height_cap_rule24 ? e.height_cap_rule24 + ' m' : null]]); }
+  if (s.id === 2 && P.areas) { const a = P.areas; return `<h3>Areas</h3>` + kv([['Plot', a.plot_area + ' sq m (' + a.plot_cents + ' cents)'], ['Built-up', a.built_up + ' sq m (' + a.built_up_sqft + ' sq ft)'], ['Coverage', a.coverage_pct + ' %'], ['FSI', a.fsi], ['Height', a.height + ' m · ' + a.storeys + ' storeys']]); }
+  if (s.id === 3 && P.services) { const v = P.services; return `<h3>Services at a glance</h3>` + kv([['Connected load', v.kw + ' kW'], ['Supply', v.supply], ['Overhead tank', v.oht + ' L'], ['Cooling', v.tr + ' TR']]) + `<p class="muted">Preliminary sizing. Licensed engineers design and sign.</p>`; }
+  if (s.id === 4 && P.landscape) { const l = P.landscape; return `<h3>Landscape areas</h3>` + kv([['Lawn', l.lawn + ' sq m'], ['Planting beds', l.planting_beds + ' sq m'], ['Kitchen garden', l.kitchen_garden + ' sq m'], ['Driveway, permeable pavers', l.driveway_permeable_pavers + ' sq m'], ['Green cover', l.green_cover_pct_of_plot + ' % of plot'], ['Permeable open space', l.permeable_pct + ' % (rule: 50 %)']]); }
+  if (s.id === 5 && P.compliance.results.length) { const o = { FAIL: 0, REVIEW: 1, PASS: 2, INFO: 3 }; const r = [...P.compliance.results].sort((a, b) => o[a.status] - o[b.status]); return `<h3>KMBR pre-check</h3><p class="muted">A pre-check to support the architect's decision, not an approval. Rule values still need confirming against the gazette.</p><div style="overflow-x:auto"><table><tr><th></th><th>Item</th><th>Required</th><th>Provided</th></tr>${r.map((x) => `<tr><td><span class="tag ${x.status}">${x.status}</span></td><td>${esc(x.item)}<br><span class="muted">${esc(x.rule)}${x.note ? ' · ' + esc(x.note) : ''}</span></td><td>${esc(x.required)}</td><td>${esc(x.provided)}</td></tr>`).join('')}</table></div>`; }
+  if (s.id === 7 && P.estimate) { const e = P.estimate, b = e.budget_check || {}; return `<h3>Cost</h3><p class="muted">Rates are unverified placeholders until replaced in rates/kerala_rates.csv.</p><table>${Object.entries(e.sections).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="num">${inr(v)}</td></tr>`).join('')}<tr><th>Works total</th><th class="num">${inr(e.works_total)}</th></tr><tr><th>Grand total incl. contingency, GST, cess, fees</th><th class="num">${inr(e.grand_total)}</th></tr><tr><td>Building cost per sq ft</td><td class="num">${inr(e.rate_per_sqft_building)}</td></tr>${['construction', 'interior'].filter((k) => b[k]).map((k) => `<tr><td>${k[0].toUpperCase() + k.slice(1)} budget ${inr(b[k].budget)}</td><td class="num"><span class="tag ${b[k].over > 0 ? 'FAIL' : 'PASS'}">${b[k].over > 0 ? 'over ' + inr(b[k].over) : 'within'}</span></td></tr>`).join('')}</table>`; }
+  return '';
+}
+async function newProject() {
+  const el = $('#panel');
+  el.innerHTML = `<h2>New project</h2><p class="what">Creates the project folder with every document template.</p><input id="nn" placeholder="Short name, no spaces - e.g. kakkanad-villa"><label style="display:flex;gap:8px;align-items:center;margin-top:10px"><input type="checkbox" id="ns" style="width:auto"> Start from the sample 4-bedroom house</label><div class="row"><button class="primary" id="nc">Create</button><button id="nx">Cancel</button></div><div class="err" id="err"></div>`;
+  $('#nx').onclick = () => P ? render() : boot();
+  $('#nc').onclick = async () => { const name = $('#nn').value.trim().replace(/[^a-zA-Z0-9_-]/g, '-'); if (!name) return; const r = await api('/api/new', { name, sample: $('#ns').checked }); if (!r.ok) { $('#err').textContent = r.output; return; } if ($('#ns').checked) await api('/api/run', { name, steps: ['all'] }); location.search = '?p=' + encodeURIComponent(name); };
+}
+boot();
+</script>
+</body>
+</html>

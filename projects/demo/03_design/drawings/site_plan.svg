@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 714 1092" width="714" height="1092">
+<rect width="714" height="1092" fill="#fff"/>
+<polygon points="100.8,869.4 613.2,869.4 613.2,100.8 100.8,100.8" fill="#fbfbf7" fill-opacity="1.0" stroke="#111" stroke-width="2"/>
+<polygon points="142.8,806.4 142.8,226.8 571.2,226.8 571.2,806.4" fill="none" fill-opacity="1.0" stroke="#0a7" stroke-width="1.6" stroke-dasharray="7 4"/>
+<polygon points="151.2,567.0 151.2,432.6 151.2,239.4 285.6,239.4 386.4,239.4 562.8,239.4 562.8,432.6 562.8,592.2 562.8,726.6 562.8,793.8 386.4,793.8 285.6,793.8 151.2,793.8 151.2,634.2" fill="#b9c7d8" fill-opacity="0.85" stroke="#345" stroke-width="1.2"/>
+<text x="357.0" y="919.8" font-size="10" fill="#111" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700">REAR - 12.20 m</text>
+<text x="357.0" y="846.3" font-size="8.5" fill="#0a5a8a" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="400">min 1.80 / avg 1.80</text>
+<text x="663.6" y="485.1" font-size="10" fill="#111" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" transform="rotate(-90 663.6 485.1)">SIDE - 18.30 m</text>
+<text x="590.1" y="485.1" font-size="8.5" fill="#0a5a8a" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="400" transform="rotate(-90 590.1 485.1)">min 1.20 / avg 1.20</text>
+<text x="357.0" y="50.4" font-size="10" fill="#111" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700">ROAD - Municipal road (6.0 m, unnotified) - 12.20 m</text>
+<text x="357.0" y="123.9" font-size="8.5" fill="#0a5a8a" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="400">min 3.30 / avg 3.30</text>
+<text x="50.4" y="485.1" font-size="10" fill="#111" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" transform="rotate(-90 50.4 485.1)">SIDE - 18.30 m</text>
+<text x="123.9" y="485.1" font-size="8.5" fill="#0a5a8a" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="400" transform="rotate(-90 123.9 485.1)">min 1.20 / avg 1.20</text>
+<polygon points="218.4,85.67999999999999 205.8,113.39999999999999 231.0,113.39999999999999" fill="#111" stroke="#fff" stroke-width="0.6"/>
+<text x="233.0" y="103.8" font-size="7.5" fill="#111" font-family="Arial,sans-serif">gate</text>
+<rect x="222.6" y="151.20000000000002" width="25.2" height="25.2" fill="#7a4a12" stroke="#fff" stroke-width="0.6"/>
+<text x="249.79999999999998" y="166.8" font-size="7.5" fill="#7a4a12" font-family="Arial,sans-serif">septic tank</text>
+<circle cx="159.6" cy="163.8" r="12.6" fill="#fff" stroke="#7a4a12" stroke-width="1.6"/>
+<text x="174.2" y="166.8" font-size="7.5" fill="#7a4a12" font-family="Arial,sans-serif">soak pit</text>
+<circle cx="558.6" cy="159.6" r="12.6" fill="#fff" stroke="#06c" stroke-width="1.6"/>
+<text x="573.2" y="162.6" font-size="7.5" fill="#06c" font-family="Arial,sans-serif">well</text>
+<polygon points="678.0,18 670.0,44 678.0,38 686.0,44" fill="#111"/><text x="678.0" y="58" font-size="11" text-anchor="middle" font-family="Arial">N</text>
+<line x1="14" y1="978.2" x2="30" y2="978.2" stroke="#0a7" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="36" y="982.2" font-size="11" font-family="Arial">Buildable envelope after KMBR yards (average values)</text>
+<line x1="14" y1="994.2" x2="30" y2="994.2" stroke="#111" stroke-width="2"/>
+<text x="36" y="998.2" font-size="11" font-family="Arial">Plot boundary</text>
+<rect x="17" y="1005.2" width="10" height="10" fill="#b9c7d8"/>
+<text x="36" y="1014.2" font-size="11" font-family="Arial">Building footprint (all floors)</text>
+<text x="14" y="1046.2" font-size="15" font-weight="700" font-family="Arial">SITE PLAN</text>
+<text x="14" y="1062.2" font-size="10.5" font-family="Arial" fill="#444">Sample Villa - Kakkanad | plot 223.26 sq m | coverage 57.9 %</text>
+<text x="14" y="1078.2" font-size="9.5" font-family="Arial" fill="#b00020" font-weight="700">FOR REVIEW - NOT A CONSTRUCTION DRAWING - subject to verification by the architect / licensed engineer</text>
+</svg>

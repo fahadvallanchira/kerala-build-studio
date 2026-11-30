@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 1171" width="680" height="1171">
+<rect width="680" height="1171" fill="#fff"/>
+<polygon points="84.0,852.6 596.4,852.6 596.4,84.0 84.0,84.0" fill="#fbfbf7" fill-opacity="1.0" stroke="#111" stroke-width="2"/>
+<polygon points="109.2,172.1 107.9,170.4 105.8,166.8 104.0,163.1 102.6,159.2 101.6,155.2 101.0,151.1 100.8,147.0 101.0,142.9 101.6,138.8 102.6,134.8 104.0,130.9 105.8,127.2 107.9,123.6 109.2,121.9 109.2,84.0 134.4,84.0 134.4,197.4 109.2,197.4" fill="#cfe6c0" fill-opacity="1.0" stroke="#8a8a8a" stroke-width="0.4"/>
+<polygon points="571.2,827.4 109.2,827.4 109.2,802.2 571.2,802.2" fill="#cfe6c0" fill-opacity="1.0" stroke="#8a8a8a" stroke-width="0.4"/>
+<polygon points="268.8,84.0 571.2,84.0 571.2,112.8 571.5,113.1 574.3,116.2 576.7,119.4 578.8,123.0 580.6,126.7 582.0,130.6 583.0,134.6 583.6,138.7 583.8,142.8 583.6,146.9 583.0,151.0 582.0,155.0 580.6,158.9 578.8,162.6 576.7,166.2 574.3,169.4 571.5,172.5 571.2,172.8 571.2,197.4 268.8,197.4" fill="#cfe6c0" fill-opacity="1.0" stroke="#8a8a8a" stroke-width="0.4"/>
+<polygon points="134.4,84.0 268.8,84.0 268.8,222.6 134.4,222.6" fill="#d9d4c7" fill-opacity="1.0" stroke="#8a8a8a" stroke-width="0.4"/>
+<polygon points="109.2,802.2 109.2,197.4 134.4,197.4 134.4,222.6 134.4,415.8 134.4,550.2 134.4,617.4 134.4,777.0 268.8,777.0 369.6,777.0 546.0,777.0 546.0,709.8 546.0,575.4 546.0,415.8 546.0,222.6 369.6,222.6 268.8,222.6 268.8,197.4 571.2,197.4 571.2,802.2" fill="#bdbdbd" fill-opacity="1.0" stroke="#8a8a8a" stroke-width="0.4"/>
+<polygon points="571.2,802.2 571.2,197.4 571.2,172.8 571.5,172.5 574.3,169.4 576.7,166.2 578.8,162.6 580.6,158.9 582.0,155.0 583.0,151.0 583.6,146.9 583.8,142.8 583.6,138.7 583.0,134.6 582.0,130.6 580.6,126.7 578.8,123.0 576.7,119.4 574.3,116.2 571.5,113.1 571.2,112.8 571.2,84.0 596.4,84.0 596.4,852.6 84.0,852.6 84.0,84.0 109.2,84.0 109.2,121.9 107.9,123.6 105.8,127.2 104.0,130.9 102.6,134.8 101.6,138.8 101.0,142.9 100.8,147.0 101.0,151.1 101.6,155.2 102.6,159.2 104.0,163.1 105.8,166.8 107.9,170.4 109.2,172.1 109.2,197.4 109.2,802.2 109.2,827.4 571.2,827.4" fill="#8fbf7a" fill-opacity="1.0" stroke="#8a8a8a" stroke-width="0.4"/>
+<polygon points="134.4,550.2 134.4,415.8 134.4,222.6 268.8,222.6 369.6,222.6 546.0,222.6 546.0,415.8 546.0,575.4 546.0,709.8 546.0,777.0 369.6,777.0 268.8,777.0 134.4,777.0 134.4,617.4" fill="#e9edf2" fill-opacity="1.0" stroke="#345" stroke-width="1.4"/>
+<text x="340.2" y="499.8" font-size="10" fill="#567" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700">BUILDING</text>
+<circle cx="566.6" cy="422.1" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="566.6" cy="197.0" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="570.8" cy="126.8" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="578.3" cy="846.7" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="503.6" cy="846.7" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="428.4" cy="846.7" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="353.2" cy="846.7" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="278.5" cy="846.7" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="203.3" cy="846.7" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="128.1" cy="846.7" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="89.0" cy="810.6" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="89.0" cy="735.8" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="89.0" cy="660.7" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="89.0" cy="585.5" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="89.0" cy="510.7" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="89.0" cy="435.5" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="89.0" cy="360.4" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="89.0" cy="285.2" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="89.0" cy="210.4" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="89.0" cy="135.2" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="113.8" cy="102.1" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="110.5" cy="174.7" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="113.8" cy="248.6" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="113.8" cy="323.8" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="113.8" cy="399.0" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="113.8" cy="473.8" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="113.8" cy="548.9" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="113.8" cy="624.1" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="113.8" cy="698.9" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="113.8" cy="774.1" r="6.72" fill="#2e7d32" stroke="#fff" stroke-width="0.6"/>
+<circle cx="583.8" cy="768.6" r="9.24" fill="#1b5e20" stroke="#fff" stroke-width="0.6"/>
+<circle cx="583.8" cy="705.6" r="9.24" fill="#1b5e20" stroke="#fff" stroke-width="0.6"/>
+<circle cx="583.8" cy="642.6" r="9.24" fill="#1b5e20" stroke="#fff" stroke-width="0.6"/>
+<circle cx="583.8" cy="579.6" r="9.24" fill="#1b5e20" stroke="#fff" stroke-width="0.6"/>
+<circle cx="583.8" cy="516.6" r="9.24" fill="#1b5e20" stroke="#fff" stroke-width="0.6"/>
+<circle cx="583.8" cy="453.6" r="9.24" fill="#1b5e20" stroke="#fff" stroke-width="0.6"/>
+<circle cx="583.8" cy="390.6" r="9.24" fill="#1b5e20" stroke="#fff" stroke-width="0.6"/>
+<circle cx="583.8" cy="327.6" r="9.24" fill="#1b5e20" stroke="#fff" stroke-width="0.6"/>
+<circle cx="583.8" cy="264.6" r="9.24" fill="#1b5e20" stroke="#fff" stroke-width="0.6"/>
+<circle cx="445.2" cy="138.6" r="84" fill="#2e7d32" fill-opacity="0.18" stroke="#2e7d32" stroke-width="1.2"/><circle cx="445.2" cy="138.6" r="4" fill="#5d4037"/>
+<text x="445.2" y="153.3" font-size="8.5" fill="#1b5e20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700">plumeria</text>
+<polygon points="277.2,140.448 271.74,152.46 282.65999999999997,152.46" fill="#e0a400" stroke="#fff" stroke-width="0.6"/>
+<polygon points="466.2,132.048 460.74,144.06 471.65999999999997,144.06" fill="#e0a400" stroke="#fff" stroke-width="0.6"/>
+<circle cx="105.0" cy="105.0" r="5.46" fill="#1565c0" stroke="#fff" stroke-width="0.6"/>
+<circle cx="575.4" cy="831.6" r="5.46" fill="#1565c0" stroke="#fff" stroke-width="0.6"/>
+<rect x="99.96" y="99.96" width="10.08" height="10.08" fill="#555" stroke="#fff" stroke-width="0.6"/>
+<rect x="570.36" y="99.96" width="10.08" height="10.08" fill="#555" stroke="#fff" stroke-width="0.6"/>
+<circle cx="201.6" cy="84.0" r="11.760000000000002" fill="#fff" stroke="#7a4a12" stroke-width="1.6"/>
+<text x="215.35999999999999" y="87.0" font-size="7.5" fill="#7a4a12" font-family="Arial,sans-serif">gate</text>
+<circle cx="218.4" cy="147.0" r="11.760000000000002" fill="#fff" stroke="#7a4a12" stroke-width="1.6"/>
+<text x="232.16" y="150.0" font-size="7.5" fill="#7a4a12" font-family="Arial,sans-serif">septic tank</text>
+<circle cx="142.8" cy="147.0" r="11.760000000000002" fill="#fff" stroke="#7a4a12" stroke-width="1.6"/>
+<text x="156.56" y="150.0" font-size="7.5" fill="#7a4a12" font-family="Arial,sans-serif">soak pit</text>
+<circle cx="541.8" cy="142.8" r="11.760000000000002" fill="#fff" stroke="#7a4a12" stroke-width="1.6"/>
+<text x="555.56" y="145.8" font-size="7.5" fill="#7a4a12" font-family="Arial,sans-serif">well</text>
+<polygon points="644.4,18 636.4,44 644.4,38 652.4,44" fill="#111"/><text x="644.4" y="58" font-size="11" text-anchor="middle" font-family="Arial">N</text>
+<rect x="17" y="939.6" width="10" height="10" fill="#cfe6c0"/>
+<text x="36" y="948.6" font-size="11" font-family="Arial">Lawn</text>
+<rect x="17" y="955.6" width="10" height="10" fill="#8fbf7a"/>
+<text x="36" y="964.6" font-size="11" font-family="Arial">Planting bed</text>
+<rect x="17" y="971.6" width="10" height="10" fill="#b98b4e"/>
+<text x="36" y="980.6" font-size="11" font-family="Arial">Kitchen garden</text>
+<rect x="17" y="987.6" width="10" height="10" fill="#d9d4c7"/>
+<text x="36" y="996.6" font-size="11" font-family="Arial">Driveway - permeable pavers</text>
+<rect x="17" y="1003.6" width="10" height="10" fill="#bdbdbd"/>
+<text x="36" y="1012.6" font-size="11" font-family="Arial">Plinth apron (paved)</text>
+<circle cx="22" cy="1024.6" r="5" fill="#fff" stroke="#2e7d32" stroke-width="1.6"/>
+<text x="36" y="1028.6" font-size="11" font-family="Arial">Tree / palm (canopy at maturity)</text>
+<circle cx="22" cy="1040.6" r="5" fill="#2e7d32"/>
+<text x="36" y="1044.6" font-size="11" font-family="Arial">Shrub / bamboo clump</text>
+<polygon points="22,1050.6 17,1061.6 27,1061.6" fill="#e0a400"/>
+<text x="36" y="1060.6" font-size="11" font-family="Arial">Garden light</text>
+<circle cx="22" cy="1072.6" r="5" fill="#1565c0"/>
+<text x="36" y="1076.6" font-size="11" font-family="Arial">Garden tap</text>
+<rect x="17" y="1083.6" width="10" height="10" fill="#555"/>
+<text x="36" y="1092.6" font-size="11" font-family="Arial">Yard drain</text>
+<text x="14" y="1124.6" font-size="15" font-weight="700" font-family="Arial">LANDSCAPE PLAN</text>
+<text x="14" y="1140.6" font-size="10.5" font-family="Arial" fill="#444">Sample Villa - Kakkanad | green cover 25.2 % of plot | permeable open space 63.0 % | preliminary</text>
+<text x="14" y="1156.6" font-size="9.5" font-family="Arial" fill="#b00020" font-weight="700">FOR REVIEW - NOT A CONSTRUCTION DRAWING - subject to verification by the architect / licensed engineer</text>
+</svg>

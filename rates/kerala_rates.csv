@@ -1,0 +1,72 @@
+code,section,description,unit,rate,basis
+C01,A Civil,Site clearing and setting out,sqm,35,placeholder
+C02,A Civil,Earthwork excavation for foundations,cum,450,placeholder
+C03,A Civil,PCC 1:4:8 below footings and floors,cum,6800,placeholder
+C04,A Civil,Random rubble masonry in foundation and basement,cum,6200,placeholder
+C05,A Civil,RCC M25 ready-mix placed and cured (footings columns beams slabs stair),cum,9500,placeholder
+C06,A Civil,Reinforcement steel Fe 500D cut bent and tied,kg,92,placeholder
+C07,A Civil,Formwork and centering,sqm,650,placeholder
+C08,A Civil,Solid concrete block / laterite masonry 200-230 thick in CM 1:6,cum,7800,placeholder
+C09,A Civil,Block partition 100-115 thick in CM 1:4 (incl. parapets),sqm,1050,placeholder
+C10,A Civil,Plinth filling with approved earth compacted,cum,900,placeholder
+C11,A Civil,Internal wall plaster 12 mm CM 1:4,sqm,420,placeholder
+C12,A Civil,External plaster 20 mm with waterproofing compound,sqm,560,placeholder
+C13,A Civil,Ceiling plaster 9 mm,sqm,450,placeholder
+C14,A Civil,Putty primer and two coats interior emulsion,sqm,260,placeholder
+C15,A Civil,Exterior weatherproof paint system,sqm,240,placeholder
+C16,A Civil,Vitrified tile flooring 600x600 with skirting,sqm,1650,placeholder
+C17,A Civil,Anti-skid ceramic flooring in wet areas,sqm,1450,placeholder
+C18,A Civil,Glazed wall tile dado in toilets and kitchen,sqm,1500,placeholder
+C20,A Civil,Main door teak with frame and hardware,no,65000,placeholder
+C21,A Civil,Internal door engineered/flush with frame and hardware,no,22000,placeholder
+C22,A Civil,Toilet door FRP/WPC with frame,no,11000,placeholder
+C23,A Civil,uPVC / aluminium windows with glass and MS safety grill,sqm,9500,placeholder
+C24,A Civil,Waterproofing to wet areas and open terraces,sqm,650,placeholder
+C25,A Civil,Staircase handrail SS/MS,rm,4500,placeholder
+C28,A Civil,Roof screed to slope with weathering course,sqm,480,placeholder
+E01,B Electrical,Light / fan / exhaust point wiring complete,no,1150,placeholder
+E02,B Electrical,6 A socket point,no,950,placeholder
+E03,B Electrical,16 A power point,no,2100,placeholder
+E04,B Electrical,AC / geyser point with dedicated circuit,no,4200,placeholder
+E05,B Electrical,Distribution boards with MCBs and RCCBs,no,24000,placeholder
+E06,B Electrical,Service connection mains cable meter board and earthing,ls,95000,placeholder
+E08,B Electrical,EV charging point provision,no,12000,placeholder
+P01,C Plumbing,Sanitary ware and CP fittings per toilet,no,65000,placeholder
+P02,C Plumbing,Internal water supply and drainage piping per toilet,no,38000,placeholder
+P03,C Plumbing,Kitchen / utility sink and plumbing,no,22000,placeholder
+P04,C Plumbing,Overhead water tank with stand and connections,litre,12,placeholder
+P05,C Plumbing,Underground sump,litre,22,placeholder
+P06,C Plumbing,Pump set with controls,no,28000,placeholder
+P07,C Plumbing,Septic tank and soak pit,ls,145000,placeholder
+P08,C Plumbing,External drainage chambers and rainwater pipes,ls,90000,placeholder
+P09,C Plumbing,Rainwater storage tank,litre,9,placeholder
+P10,C Plumbing,Rainwater recharge pit,ls,35000,placeholder
+P11,C Plumbing,Solar water heater installed,litre,320,placeholder
+H01,D HVAC,Inverter split AC 5-star supplied and installed,TR,36000,placeholder
+H02,D HVAC,Exhaust fan with louvre,no,2800,placeholder
+X01,E External,Compound wall 1.5 m high plastered and painted,rm,6500,placeholder
+X02,E External,Entrance gate,ls,85000,placeholder
+X03,E External,Yard paving / interlock (permeable),sqm,950,placeholder
+I01,F Interiors,Modular kitchen base + wall units with granite counter,rm,32000,placeholder
+I02,F Interiors,Wardrobes and built-in storage,sqm,16500,placeholder
+I03,F Interiors,TV / feature wall unit,no,65000,placeholder
+I04,F Interiors,Gypsum false ceiling with cove,sqm,1150,placeholder
+I05,F Interiors,Light fittings,no,1400,placeholder
+I06,F Interiors,Ceiling fans (BLDC),no,4200,placeholder
+I07,F Interiors,Bed with side tables and mattress,no,55000,placeholder
+I08,F Interiors,Sofa set,no,85000,placeholder
+I09,F Interiors,Dining set,no,70000,placeholder
+I10,F Interiors,Study / work desk with chair,no,28000,placeholder
+I11,F Interiors,Vanity and mirror per toilet,no,22000,placeholder
+L01,G Landscape,Lawn turfing incl. levelling,sqm,180,placeholder
+L02,G Landscape,Planting bed preparation with manure and mulch,sqm,450,placeholder
+L03,G Landscape,Feature / shade tree sapling 6-8 ft planted and staked,no,3500,placeholder
+L04,G Landscape,Palm 6-8 ft planted,no,4500,placeholder
+L05,G Landscape,Bamboo screen clump with root barrier,no,1800,placeholder
+L06,G Landscape,Shrubs and climbers planted,no,250,placeholder
+L07,G Landscape,Permeable interlocking / grass pavers on compacted base,sqm,1150,placeholder
+L08,G Landscape,Plinth protection apron PCC with tile / stone,sqm,950,placeholder
+L09,G Landscape,Garden light with cabling,no,3200,placeholder
+L10,G Landscape,Garden tap with supply line,no,2500,placeholder
+L11,G Landscape,Yard drain gully with connection,no,6500,placeholder
+L12,G Landscape,Good earth / topsoil 150 mm,cum,1400,placeholder

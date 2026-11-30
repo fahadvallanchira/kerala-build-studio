@@ -1,0 +1,8 @@
+shapely>=2.0
+ezdxf>=1.1
+openpyxl>=3.1
+pyyaml>=6.0
+# optional, for `kbs.py shots` (PNG previews and model screenshots):
+# playwright>=1.40   then: playwright install chromium
+# optional, for `kbs.py blender` when the Blender program is not installed (needs a Python version bpy supports):
+# bpy

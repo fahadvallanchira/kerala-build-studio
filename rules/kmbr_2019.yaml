@@ -1,0 +1,273 @@
+# Kerala Municipality Building Rules, 2019 — machine-readable extract
+# ---------------------------------------------------------------------------
+# Base: G.O.(P) No.77/2019/LSGD, S.R.O. 828/2019 (Gazette Extra. 2691, 08-Nov-2019)
+# Amendments read in: 2020, 2021, 2023, and the 2025 amendments
+#   (S.R.O. 297/2025 of 19-Mar-2025 and S.R.O. 1240/2025 of 29-Oct-2025, Gazette Extra. 3808).
+# Extracted: 2026-11-18 from the LSGD-hosted gazette PDF (see rules/SOURCES.md).
+#
+# STATUS OF THIS FILE: an engineering aid, NOT the law. Every value carries
+#   conf: high   -> read from the gazette text, two readings agree
+#   conf: medium -> read from the gazette text once, or readings differed
+#   conf: low    -> carried from the 1999 rules / secondary summaries
+# Anything below "high" is reported as REVIEW (never PASS) by kmbr_check.py.
+# The architect / licensed engineer must confirm against the gazette before G3.
+# Panchayat areas use KPBR 2019 (rules/kpbr_2019_notes.md) — do not use this file as-is.
+# ---------------------------------------------------------------------------
+meta:
+  ruleset: KMBR-2019
+  as_amended_to: "2025-10-29"
+  extracted_on: "2026-11-18"
+  applies_to: [municipality, corporation]
+
+small_plot:            # Rule 26 Table 4 row 2
+  max_plot_area: 125
+  max_built_up: 200
+  occupancies: [A1, F]
+
+low_risk:              # Rule 2(1)(bna), Rule 4(2): acknowledgement certificate deemed permit
+  conf: medium
+  A1: {max_built_up: 300, max_storeys: 2}
+  A2: {max_built_up: 200}
+  B:  {max_built_up: 200}
+  D:  {max_built_up: 200}
+  F:  {max_built_up: 250, max_storeys: 2}
+  G1: {max_built_up: 200}
+
+yards:                 # Rule 26, Table 4 — metres {avg, min}
+  conf: medium
+  note: "Average yard = yard area / length of that side (Note to Table 4)."
+  rows:
+    - id: small_plot_A1_F
+      when: {small_plot: true}
+      front: {avg: 1.8, min: 1.2}
+      rear:  {avg: 1.0, min: 0.5}
+      side:  {avg: 0.6, min: 0.6}
+    - id: A1_A2_any__F_upto_200
+      when: {occupancy: [A1, A2]}
+      front: {avg: 3.0, min: 1.8}
+      rear:  {avg: 1.5, min: 1.0}
+      side:  {avg: 1.0, min: 1.0}
+    - id: F_upto_200
+      when: {occupancy: [F], max_built_up: 200}
+      front: {avg: 3.0, min: 1.8}
+      rear:  {avg: 1.5, min: 1.0}
+      side:  {avg: 1.0, min: 1.0}
+    - id: F_above_200
+      when: {occupancy: [F], min_built_up: 200}
+      front: {avg: 3.0, min: 3.0}
+      rear:  {avg: 1.5, min: 1.5}
+      side:  {avg: 1.0, min: 1.0}
+    - id: BCE_200_500
+      when: {occupancy: [B, C, E], max_built_up: 500}
+      front: {avg: 5.0, min: 3.0}
+      rear:  {avg: 2.0, min: 1.5}
+      side:  {avg: 2.0, min: 1.5}
+    - id: BCE_above_500
+      when: {occupancy: [B, C, E], min_built_up: 500}
+      front: {avg: 6.0, min: 4.5}
+      rear:  {avg: 3.0, min: 1.5}
+      side:  {avg: 2.0, min: 1.5}
+    - id: D_200_500
+      when: {occupancy: [D], max_built_up: 500}
+      front: {avg: 6.0, min: 4.5}
+      rear:  {avg: 2.0, min: 1.5}
+      side:  {avg: 2.0, min: 1.5}
+    - id: D_500_800
+      when: {occupancy: [D], min_built_up: 500, max_built_up: 800}
+      front: {avg: 7.5, min: 5.0}
+      rear:  {avg: 3.0, min: 1.5}
+      side:  {avg: 4.0, min: 1.5}
+    - id: D_above_800
+      when: {occupancy: [D], min_built_up: 800}
+      front: {avg: 10.5, min: 6.0}
+      rear:  {avg: 3.0, min: 1.5}
+      side:  {avg: 5.0, min: 1.5}
+    - id: G1_upto_200
+      when: {occupancy: [G1], max_built_up: 200}
+      front: {avg: 3.0, min: 3.0}
+      rear:  {avg: 2.0, min: 2.0}
+      side:  {avg: 2.0, min: 2.0}
+    - id: G1_above_200
+      when: {occupancy: [G1], min_built_up: 200}
+      front: {avg: 3.0, min: 3.0}
+      rear:  {avg: 3.0, min: 3.0}
+      side:  {avg: 3.0, min: 3.0}
+    - id: G2
+      when: {occupancy: [G2]}
+      front: {avg: 5.0, min: 5.0}
+      rear:  {avg: 5.0, min: 5.0}
+      side:  {avg: 3.0, min: 3.0}
+    - id: H_upto_300
+      when: {occupancy: [H], max_built_up: 300}
+      front: {avg: 3.0, min: 1.8}
+      rear:  {avg: 1.5, min: 1.0}
+      side:  {avg: 1.0, min: 1.0}
+    - id: H_above_300
+      when: {occupancy: [H], min_built_up: 300}
+      front: {avg: 6.0, min: 4.5}
+      rear:  {avg: 3.0, min: 1.5}
+      side:  {avg: 2.0, min: 1.5}
+    - id: I
+      when: {occupancy: [I]}
+      front: {avg: 7.5, min: 7.5}
+      rear:  {avg: 7.5, min: 7.5}
+      side:  {avg: 7.5, min: 7.5}
+    - id: J
+      when: {occupancy: [J]}
+      front: {avg: 10.5, min: 10.5}
+      rear:  {avg: 5.0, min: 5.0}
+      side:  {avg: 5.0, min: 5.0}
+  height_increment:    # Rule 26: above 10 m, +0.5 m per 3 m of height (till 16 m per 2025 text)
+    conf: medium
+    above: 10.0
+    add_per_step: 0.5
+    step: 3.0
+  no_opening_reduction: 0.5   # one side/rear yard may reduce up to 50 cm if no opening on that side
+  min_permeable_open_space_pct: 50   # Rule 26: at least 50 % of open space unpaved/permeable
+  tank_boundary_clearance: 0.5       # rainwater / below-ground domestic tanks from non-road boundary
+  yard_tolerance_at_completion: {pct: 5, max_m: 0.25}   # Rule 20
+
+road_setback:          # Rule 23, Table 3 — plot boundary abutting street to building
+  conf: medium
+  NH: 3.0
+  SH: 3.0
+  district: 3.0
+  notified: 3.0
+  unnotified_6m_plus: 3.0
+  unnotified_under_6m: 2.0
+  cul_de_sac: 2.0        # up to 250 m long, building up to 8 m high
+  lane: 1.5              # up to 75 m; 1.0 with neighbours' written consent (<= 5 plots)
+  septic_from_road_boundary: 1.2
+
+height:                # Rule 24
+  conf: medium
+  formula: "max height = 2 x (street width + front yard)"
+  applies_within_m_of_building_line: 9
+  exempt: {occupancy: A1, max_units: 2, max_height: 8.0}
+
+coverage_fsi:          # Rule 27, Table 6
+  conf: medium
+  additional_fsi_fee_per_sqm: 5000
+  rows:
+    A1: {coverage: 65, fsi: 3.0, fsi_fee: 4.0}
+    A2: {coverage: 65, fsi: 2.5, fsi_fee: 4.0}
+    B:  {coverage: 40, fsi: 2.5, fsi_fee: 3.0}     # up to HSS; other educational 50 %
+    C:  {coverage: 50, fsi: 2.5, fsi_fee: 3.5}
+    D:  {coverage: 40, fsi: 1.5, fsi_fee: 2.5}
+    D1: {coverage: 70, fsi: 1.5, fsi_fee: 1.5}
+    E:  {coverage: 60, fsi: 3.0, fsi_fee: 4.0}
+    F:  {coverage: 65, fsi: 3.0, fsi_fee: 4.0}
+    G1: {coverage: 65, fsi: 3.5, fsi_fee: 4.5}
+    G2: {coverage: 65, fsi: 2.5, fsi_fee: 4.0}
+    G3: {coverage: 75, fsi: 2.5, fsi_fee: 2.5}
+    H:  {coverage: 70, fsi: 3.0, fsi_fee: 4.0}
+    I:  {coverage: 45, fsi: 1.2, fsi_fee: 1.2}
+    J:  {coverage: 65, fsi: 3.0, fsi_fee: 4.0}
+
+access:                # Rule 28 — minimum access width (m) by total floor area (sq m)
+  conf: medium
+  A1_single_unit_upto_300: 0.0
+  A1: [[300, 1.2], [600, 2.0], [1000, 3.0], [4000, 3.6], [8000, 5.0], [18000, 6.0], [24000, 7.0], [1.0e+9, 8.0]]
+  A2: [[300, 2.4], [1000, 3.0], [4000, 3.6], [8000, 5.0], [18000, 6.0], [1.0e+9, 8.0]]
+  B_to_F: [[300, 1.2], [1000, 3.0], [1500, 3.6], [6000, 5.0], [12000, 6.0], [18000, 7.0], [1.0e+9, 8.0]]
+  G1_G2: [[300, 3.0], [1500, 3.6], [6000, 5.0], [1.0e+9, 6.0]]
+  H: [[500, 3.6], [1500, 5.0], [1.0e+9, 7.0]]
+  I: [[1.0e+9, 7.0]]
+  J: [[1.0e+9, 12.0]]
+  motorable_access_for_car_parking: 3.0    # 2.4 for A1 with <= 8 units
+
+parking:               # Rule 29
+  conf: medium
+  car_space: [5.5, 2.7]
+  two_wheeler_share_of_car_area_pct: 25
+  visitor_pct: 15
+  a1_apartments_table9:     # by floor area per dwelling unit -> spaces per unit
+    # NOTE: 2020 text said 1 per 3 units for <= 75 sq m; the 2025 reading gave 1 per 2. Confirm.
+    - {max_unit_area: 75,   per_unit: 0.5}
+    - {max_unit_area: 185,  per_unit: 1.0}
+    - {max_unit_area: 300,  per_unit: 1.5}
+    - {max_unit_area: 1.0e+9, per_unit: 2.0}
+  a1_single_dual: "Table 9 addresses apartments/flats; no numeric minimum read for single/dual houses."
+  table10_sqm_per_car:
+    A2: 90
+    B: 300        # high schools; higher education 120
+    C: 90
+    D: 20         # wedding / community halls 15
+    D1: 250
+    E: 90
+    F: 90
+    G1: 240
+    G2: 240
+    H: 240
+    J: 60
+  ev_charging: "Required for buildings with parking; number of points as notified by Government."
+
+parts_of_building:     # Rules 33-42
+  conf: medium
+  habitable_room_min_height: 3.0     # Rule 33 — residential is listed among the exceptions
+  bathroom: {min_area: 1.5, min_side: 1.1}
+  latrine:  {min_area: 1.1, min_side: 1.0}
+  combined_bath_wc: {min_area: 2.2, min_side: 1.1}
+  bath_min_height: 2.1
+  two_staircases_if_floors_over: 3
+  fire_escape_if_storeys_over: {residential: 3, other: 2}
+  travel_distance_max: {sprinklered: 45, other: 30}
+  parapet_min_height: 1.2
+  parapet_max_gap: 0.10
+  occupant_load_sqm_per_person: {A1: 12.5, A2: 4.0, B: 4.0, C: 15.0, D: 1.5, E: 10.0, F: 4.5, G1: 10.0, G2: 10.0, H: 30.0, I: 10.0, J: 4.5}
+  lift_or_ramp: "Needed above one floor except single/dual residential up to 1000 sq m and flats up to 2500 sq m."
+
+wells_and_pits:        # Rule 75, Rule 79
+  conf: low
+  well_to_pit_min: 7.5            # well to septic tank / soak pit / leach pit
+  pit_to_boundary_min: 1.2
+  well_to_boundary_min: 1.2
+
+rainwater:             # Rule 76
+  conf: low
+  required_above_built_up: 300    # 2025: all occupancies except H, slope <= 20 deg  (conf medium)
+  litres_per_sqm:                 # carried from the 1999 rule 109A/B capacities; confirm in Rule 76(3)
+    A1: 25
+    A2: 25
+    B: 50
+    C: 50
+    D: 50
+    E: 50
+    F: 0
+    G1: 50
+    G2: 50
+    H: 25
+
+solar:                 # Rule 77, Table 19 — kW per sq m of built-up area
+  conf: medium
+  required_above_built_up: 500
+  kw_per_sqm:
+    A1_single_dual: 0.0023
+    A1_apartment: 0.0017
+    A2: 0.0027
+    C: 0.0033
+    D: 0.0050
+
+waste:                 # Rule 79
+  conf: medium
+  biodegradable_system_if_residential_over: 300
+
+overhead_lines:        # Rule 22, Table 2 — minimum horizontal clearance (m)
+  conf: medium
+  rows: [[11, 1.2], [33, 2.0]]
+  above_33kv: "2.0 + 0.3 per additional 33 kV"
+
+nocs:                  # Rule 5, Table A (thresholds)
+  conf: medium
+  fire_noc: {built_up_over: 1000, height_over: 15, always: [D, I, J]}
+  fire_self_declaration: {built_up_from: 300, built_up_to: 1000}
+  airport_reference_point_km: 20
+  railway_boundary_m: 30
+  protected_monument_m: 300
+  max_slope_deg: 45
+
+permit:                # Rule 15
+  conf: medium
+  validity_years: 5
+  extension_years: 5
+  max_total_years: 10
